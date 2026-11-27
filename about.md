@@ -50,20 +50,13 @@ Security runs through all of it. It's not a separate discipline in my work — i
 ## Professional Experience
 
 **Zeal Digital — Website Project Manager & Developer**
-Australia · Present
+Parramatta, Australia · Present
 
 At Zeal Digital, I work at the intersection of technology, project management and client communication. My role involves taking website projects from an initial idea to a fully developed and functional digital experience.
 
 I work directly with clients to understand their business goals, translate requirements into actionable plans and coordinate with design, development and SEO teams to bring each project to life. From reviewing mockups and overseeing development to conducting quality assurance and managing website launches, I stay involved throughout every stage of the process.
 
 Being technically involved while managing projects gives me a different perspective. I understand the challenges developers face, the expectations clients have and the importance of bringing both together. For me, successful project delivery isn't just about launching a website — it's about building something that works, serves its purpose and delivers real value to the business.
-
-**Prabidhi Labs — Software Engineer**
-Kathmandu · Seven years
-
-My time at Prabidhi Labs was the foundation of everything that followed. I worked on backend development, infrastructure management, and security operations for a large and varied portfolio of production web systems. Managing more than a hundred live environments means confronting the full range of problems that don't appear in controlled settings: cascading failures, security incidents, deployment complexity, and clients who need things fixed now.
-
-I developed strong instincts for production reliability here. I also developed a habit of understanding what was actually happening in a system rather than treating symptoms — a habit that eventually led me toward cybersecurity research.
 
 **Warrimoo Kitchens — ICT Security and Systems Support**
 Sydney, Australia
@@ -75,6 +68,12 @@ Sydney, Australia
 
 Contributed to a production platform built with Next.js, PostgreSQL, and a headless CMS. This was collaborative, open-source-style development in a real-world setting, with real users depending on the output. It was also my first substantial professional experience in the Australian tech ecosystem.
 
+**Prabidhi Labs — Software Engineer**
+Kathmandu · Nepal · Seven years
+
+My time at Prabidhi Labs was the foundation of everything that followed. I worked on backend development, infrastructure management, and security operations for a large and varied portfolio of production web systems. Managing more than a hundred live environments means confronting the full range of problems that don't appear in controlled settings: cascading failures, security incidents, deployment complexity, and clients who need things fixed now.
+
+I developed strong instincts for production reliability here. I also developed a habit of understanding what was actually happening in a system rather than treating symptoms — a habit that eventually led me toward cybersecurity research.
 ---
 
 ## Research and Cybersecurity
