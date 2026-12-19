@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "What Is OWASP? OWASP Top 10 for PHP and Python Developers"
-date: 2026-12-20
+date: 2026-12-19
 categories: [cybersecurity]
 tags: [owasp, owasp-top-10, appsec, python, django, php, laravel, wordpress, backend]
 excerpt: "Writing code that works and writing code that is secure are two different things. A practical walk through the OWASP Top 10:2025 with Python, Django, PHP, Laravel and WordPress examples."
