@@ -1,11 +1,11 @@
 ---
+layout: post
 title: "What Is OWASP? OWASP Top 10 for PHP and Python Developers"
-published: false
-description: "A practical walk through the OWASP Top 10:2025 with Python, Django, PHP, Laravel and WordPress examples."
-tags: security, python, php, webdev
-canonical_url: https://abinrimal.github.io/blog/what-is-owasp-top-10-for-php-and-python-developers/
+date: 2026-12-20
+categories: [cybersecurity]
+tags: [owasp, owasp-top-10, appsec, python, django, php, laravel, wordpress, backend]
+excerpt: "Writing code that works and writing code that is secure are two different things. A practical walk through the OWASP Top 10:2025 with Python, Django, PHP, Laravel and WordPress examples."
 ---
-
 
 As a developer, most of our work revolves around building web applications, working with databases, developing APIs and integrating different services.
 
