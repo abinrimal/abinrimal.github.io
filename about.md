@@ -50,11 +50,13 @@ Security runs through all of it. It's not a separate discipline in my work — i
 ## Professional Experience
 
 **Zeal Digital — Website Project Manager & Developer**
-Parramatta, Australia · Present
+Parramatta, Australia · Full-time, on-site · Aug 2026 – Present
 
-At Zeal Digital, I work at the intersection of technology, project management and client communication. My role involves taking website projects from an initial idea to a fully developed and functional digital experience.
+At Zeal Digital, I work at the intersection of technology, project management and client communication. My role involves delivering website and e-commerce projects from requirements gathering through to deployment, coordinating client expectations, technical specifications, development milestones and cross-functional teams.
 
 I work directly with clients to understand their business goals, translate requirements into actionable plans and coordinate with design, development and SEO teams to bring each project to life. From reviewing mockups and overseeing development to conducting quality assurance and managing website launches, I stay involved throughout every stage of the process.
+
+On the development side, I build custom WordPress functionality, including a published plugin that retrieves and maps external API data through shortcodes, so the same integration works across themes and page builders. I also write custom PHP and JavaScript solutions, troubleshoot Shopify theme issues and coordinate technical enhancements across client projects, which keeps delivery moving without waiting on a handoff.
 
 Being technically involved while managing projects gives me a different perspective. I understand the challenges developers face, the expectations clients have and the importance of bringing both together. For me, successful project delivery isn't just about launching a website — it's about building something that works, serves its purpose and delivers real value to the business.
 
@@ -106,9 +108,9 @@ I'm drawn to distributed systems, automation, and the security properties that e
 
 ## Looking Ahead
 
-I'm seeking my first graduate or junior role in Australia, in backend engineering, cloud engineering, cybersecurity, or DevOps — or some combination of the four. Platform engineering and AI-assisted software development are areas I'm actively moving into.
+I'm looking for a web developer or backend developer role in Australia. I bring seven years of production engineering experience, a current role delivering client websites and e-commerce projects, and a security-first approach to everything I build. Platform engineering and AI-assisted software development are areas I'm actively moving into.
 
-I want to work on distributed systems at production scale. I want to contribute to infrastructure that other engineers depend on. I want to keep building things that have to work.
+I want to build and maintain systems that people depend on, from APIs and integrations to the sites and platforms built on top of them. I want to keep building things that have to work.
 
 ---
 
