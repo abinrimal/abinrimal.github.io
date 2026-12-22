@@ -300,3 +300,7 @@
 .post-card { padding: 0; overflow: hidden; gap: 0; }
 .post-card__body { display: flex; flex-direction: column; gap: 0.55rem; flex: 1; }
 .post-card__media .article-cover__title { font-size: 1.35rem; }
+
+// Polish: long-word/code overflow safety on small screens
+.article-body { overflow-wrap: break-word; }
+.article-body pre { max-width: 100%; }

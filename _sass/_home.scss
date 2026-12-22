@@ -202,3 +202,7 @@
   .media-frame img { transition: none; }
   .work-row:hover .media-frame img { transform: none; }
 }
+
+// Polish: anchor offset for sticky header, image rendering
+section[id] { scroll-margin-top: 5.5rem; }
+.media-frame img, .article-cover img { image-rendering: auto; }
