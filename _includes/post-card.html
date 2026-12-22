@@ -1,38 +1,22 @@
-<article class="post-card" aria-label="{{ include.post.title }}">
+<article class="post-card" aria-labelledby="post-card-{{ include.post.slug }}">
   {% assign post = include.post %}
-
-  {% if post.categories.size > 0 %}
-    {% assign primary_category = post.categories | first %}
-    <p class="post-card__angle">{{ primary_category }}</p>
-  {% endif %}
-
-  <h3 class="post-card__title">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-  </h3>
-
-  <p class="post-card__excerpt">{{ post.excerpt | strip_html | truncatewords: 35 }}</p>
-
-  <footer class="post-card__footer">
-    <p class="post-card__meta">
-      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%d %b %Y" }}</time>
-      <span class="post-card__dot" aria-hidden="true">·</span>
-      {% assign words = post.content | number_of_words %}
-      {% if words < 200 %}
-        <span>1 min read</span>
-      {% else %}
-        <span>{{ words | divided_by: 200 | plus: 1 }} min read</span>
-      {% endif %}
-    </p>
-
-    {% if post.categories.size > 1 %}
-      <ul class="tag-list" aria-label="Categories">
-        {% for category in post.categories limit:2 %}
-          {% assign category_slug = category | slugify %}
-          <li>
-            <a class="tag" href="{{ '/categories/' | append: category_slug | append: '/' | relative_url }}">{{ category }}</a>
-          </li>
-        {% endfor %}
-      </ul>
+  <a class="post-card__media" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {% include article-cover.html post=post %}
+  </a>
+  <div class="post-card__body">
+    {% if post.categories.size > 0 %}
+      <p class="post-card__angle">{{ post.categories | first }}</p>
     {% endif %}
-  </footer>
+    <h3 id="post-card-{{ post.slug }}" class="post-card__title">
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </h3>
+    <p class="post-card__excerpt">{{ post.description | default: post.excerpt | strip_html | truncatewords: 35 }}</p>
+    <footer class="post-card__footer">
+      <p class="post-card__meta">
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%d %b %Y" }}</time>
+        <span class="post-card__dot" aria-hidden="true">·</span>
+        <span>{% include reading-time.html content=post.content %}</span>
+      </p>
+    </footer>
+  </div>
 </article>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="t d">
+<title id="t">Hybrid Honeypot</title><desc id="d">Building a threat trap</desc>
+<rect width="960" height="600" fill="#0b2239"/>
+<rect x="0" y="0" width="960" height="6" fill="#14b8a6"/>
+<text x="48" y="86" font-family="Georgia,serif" font-size="40" fill="#f5f1e8">Hybrid Honeypot</text>
+<text x="48" y="126" font-family="monospace" font-size="17" letter-spacing="2" fill="#5eead4">BUILDING A THREAT TRAP</text>
+<rect x="40" y="250" width="190" height="120" rx="14" fill="#102a44" stroke="#33506e" stroke-width="2"/>
+<text x="135" y="298" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#f5f1e8">SSH trap</text>
+<text x="135" y="352" text-anchor="middle" font-family="monospace" font-size="14" fill="#a9bcd4">Cowrie</text>
+<path d="M236 310 h28" stroke="#5eead4" stroke-width="3"/><path d="M256 303 l10 7 l-10 7" fill="none" stroke="#5eead4" stroke-width="3"/>
+<rect x="270" y="250" width="190" height="120" rx="14" fill="#102a44" stroke="#33506e" stroke-width="2"/>
+<text x="365" y="298" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#f5f1e8">Web trap</text>
+<text x="365" y="352" text-anchor="middle" font-family="monospace" font-size="14" fill="#a9bcd4">Glastopf</text>
+<path d="M466 310 h28" stroke="#5eead4" stroke-width="3"/><path d="M486 303 l10 7 l-10 7" fill="none" stroke="#5eead4" stroke-width="3"/>
+<rect x="500" y="250" width="190" height="120" rx="14" fill="#102a44" stroke="#14b8a6" stroke-width="2"/>
+<text x="595" y="298" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#f5f1e8">IDS</text>
+<text x="595" y="352" text-anchor="middle" font-family="monospace" font-size="14" fill="#a9bcd4">Snort</text>
+<path d="M696 310 h28" stroke="#5eead4" stroke-width="3"/><path d="M716 303 l10 7 l-10 7" fill="none" stroke="#5eead4" stroke-width="3"/>
+<rect x="730" y="250" width="190" height="120" rx="14" fill="#102a44" stroke="#33506e" stroke-width="2"/>
+<text x="825" y="298" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#f5f1e8">ML + dashboard</text>
+<text x="825" y="352" text-anchor="middle" font-family="monospace" font-size="14" fill="#a9bcd4">FastAPI</text>
+<text x="48" y="520" font-family="monospace" font-size="16" fill="#8fa6bd">Designing a multi-sensor honeypot with ML anomaly detection.</text>
+</svg>

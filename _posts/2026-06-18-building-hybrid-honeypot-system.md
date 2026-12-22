@@ -4,6 +4,9 @@ title: "Building a Hybrid Honeypot System"
 date: 2026-06-18
 categories: [cybersecurity, projects]
 tags: [honeypot, snort, python, machine-learning, security]
+description: "Designing a multi-sensor honeypot with Cowrie, Glastopf, Snort IDS, and ML anomaly detection — what I learned building a system to attract and classify attackers."
+cover_image: "/assets/images/blog/hybrid-honeypot/cover.svg"
+cover_alt: "Cover diagram for the hybrid honeypot article showing SSH and web traps, Snort IDS, and an ML dashboard"
 excerpt: "Most cybersecurity students write reports about threats. I built a system to attract them. Here's what I learned designing a multi-sensor honeypot with ML anomaly detection."
 ---
 

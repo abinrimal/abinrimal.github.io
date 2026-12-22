@@ -1,13 +1,18 @@
 ---
 layout: default
 ---
-<section class="section">
+<section class="blog-hero" aria-labelledby="category-heading">
   <div class="container">
-    <h1>Category: {{ page.category }}</h1>
-    <div class="post-grid">
-      {% for post in site.categories[page.category] %}
-        {% include post-card.html post=post %}
-      {% endfor %}
-    </div>
+    <p class="section-eyebrow">Technical Writing</p>
+    <h1 id="category-heading" class="blog-hero__title">{{ page.category }}</h1>
+    <p class="blog-hero__standfirst">Articles filed under {{ page.category }}.</p>
   </div>
 </section>
+<div class="container">
+  <div class="post-grid">
+    {% for post in site.categories[page.category] %}
+      {% include post-card.html post=post %}
+    {% endfor %}
+  </div>
+  <p><a href="{{ '/blog/' | relative_url }}">← All articles</a></p>
+</div>
