@@ -1,16 +1,17 @@
-# Technical expertise — grouped capabilities, sourced from existing site content.
-- category: "Backend & APIs"
-  description: "API-first services that other engineers can reason about without reading the source."
-  items: ["Python", "FastAPI", "PHP", "Laravel", "Node.js", "REST API design"]
-- category: "Data"
-  description: "Schema design and query performance as first-class engineering concerns."
-  items: ["PostgreSQL", "MySQL", "MongoDB", "Schema design", "Query optimisation"]
-- category: "Cloud & Delivery"
-  description: "Infrastructure I can version, review, and roll back — environments that behave the same in development and production."
-  items: ["AWS (EC2 · S3 · IAM)", "Docker", "Docker Compose", "GitHub Actions", "CI/CD", "Linux (Ubuntu)"]
-- category: "Security Engineering"
-  description: "Security as a design constraint from the start, not a separate discipline bolted on later."
-  items: ["OWASP Top 10", "Snort IDS", "Honeypot design", "IAM / RBAC", "ML anomaly detection"]
-- category: "Web Delivery"
-  description: "Client-facing web and e-commerce systems, from custom functionality to launch."
-  items: ["Next.js", "WordPress", "Shopify (Liquid)", "JavaScript", "Headless CMS"]
+# Technical skills — grouped by engineering capability, as listed on
+# Abin's resume. No expertise levels or certifications are claimed.
+- category: "Backend engineering"
+  description: "Server-side services and APIs, mainly in Python and PHP."
+  items: ["Python", "FastAPI", "Django", "PHP", "Laravel", "REST APIs"]
+- category: "Frontend development"
+  description: "Web interfaces for the applications and platforms I build."
+  items: ["JavaScript", "React", "Next.js", "HTML", "CSS"]
+- category: "Databases and integration"
+  description: "Data modelling, storage, and connecting systems through APIs."
+  items: ["PostgreSQL", "MySQL", "Redis", "REST", "SOAP/WSDL"]
+- category: "Cloud and DevOps"
+  description: "Cloud infrastructure, containers, and automated delivery."
+  items: ["AWS", "Azure", "Docker", "Terraform", "GitHub Actions", "Linux"]
+- category: "Application security"
+  description: "Secure development practice, informed by cybersecurity research."
+  items: ["OWASP", "Secure development practices", "Cybersecurity research"]

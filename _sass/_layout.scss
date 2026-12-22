@@ -176,6 +176,36 @@ section + section { border-top: 1px solid var(--border); }
   color: var(--paper);
 }
 
+.hero-identity {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1.1rem;
+  margin: 0 0 var(--space-3);
+  line-height: 1.35;
+}
+
+.hero-identity__role {
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--paper);
+}
+
+.hero-identity__specialisation {
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--teal-300);
+}
+
+.hero-identity__location {
+  font-size: 1rem;
+  color: var(--muted-on-navy);
+}
+
 .hero-name {
   margin: 0 0 var(--space-1);
   font-size: var(--text-lg);
