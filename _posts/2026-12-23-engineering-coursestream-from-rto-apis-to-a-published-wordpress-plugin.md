@@ -7,6 +7,8 @@ tags: [wordpress, php, api-integration, plugin-development, coursestream]
 description: "How I built CourseStream for Australian RTO — an API-driven WordPress plugin that streams live course data from .rto.net.au SMS portals through shortcodes, and what publishing it on WordPress.org taught me."
 featured: true
 toc: true
+cover_image: /assets/images/blog/engineering-coursestream/cover.png
+cover_alt: "CourseStream for Australian RTO banner — Open API integration, live course tickers, catalog grids and intake pricing tables — above its WordPress.org listing"
 excerpt: "Displaying live course data from an RTO student management system on WordPress, without duplicating it — the architecture, decisions, and WordPress.org review behind CourseStream."
 ---
 
@@ -27,6 +29,11 @@ I set out to develop a plugin which could be a lightweight integration plugin th
 
 Rather than duplicating upstream records into custom post types, I designed the plugin around an API-driven architecture with separately stored presentation overrides under the `CourseStream\AustralianRto` namespace (`declare(strict_types=1);`), storing configuration and presentation overrides separately in `wp_options`.
 
+<figure>
+  <img src="{{ '/assets/images/blog/engineering-coursestream/figure-1-architecture.svg' | relative_url }}" alt="System architecture diagram showing the upstream RTO SMS portal connecting over HTTPS to the CourseStream plugin core, settings and shortcode renderers in WordPress, and the public frontend theme" width="1457" height="1066" loading="lazy" decoding="async">
+  <figcaption>Figure 1: System Architecture Blueprint</figcaption>
+</figure>
+
 Core Modules and Responsibilities:
 
 - **`coursestream-for-australian-rto.php`:** Boots `Plugin::boot()` and exposes global PHP developer helpers (`csar_get_courses()`, `csar_get_locations()`, `csar_get_location_course_map()`).
@@ -34,15 +41,40 @@ Core Modules and Responsibilities:
 - **`Settings.php`:** Renders the CourseStream Control Center (`csar-dashboard`) with an inline SVG admin icon, synchronized sidebar submenus (`submenu_file` filter), live upstream connection testing via `wp_ajax_*`, a Course Customisations manager, and a Developer Hub.
 - **Shortcode Renderers (`Shortcode.php`, `ShortcodeCourses.php`, `ShortcodeCourseDetails.php`):** Consume upstream course streams, merge admin overrides keyed by uppercase `courseCode`, apply developer filter hooks, and output escaped HTML.
 
+<figure>
+  <img src="{{ '/assets/images/blog/engineering-coursestream/figure-2-control-center.png' | relative_url }}" alt="CourseStream Control Center in WordPress admin showing upstream RTO platform configuration fields for base URL, provider ID and HTTP timeout" width="1280" height="950" loading="lazy" decoding="async">
+  <figcaption>Figure 2: CourseStream Control Center</figcaption>
+</figure>
+
 ## Data Flow Diagram
 
 Every frontend render follows a strict validation and enrichment pipeline:
+
+<figure>
+  <img src="{{ '/assets/images/blog/engineering-coursestream/figure-3-data-flow.svg' | relative_url }}" alt="Data flow sequence diagram from a visitor request through the shortcode or PHP helper, upstream API fetch, admin override merge, to escaped HTML output" width="785" height="966" loading="lazy" decoding="async">
+  <figcaption>Figure 3: Data Flow Diagram</figcaption>
+</figure>
 
 **Transport & Validation:** Requests run through WordPress's native `wp_remote_get()` transport layer, enforcing `https://` origins, configurable HTTP timeouts, and payload validation.
 
 **Non-Destructive Override Merging:** Admin customisations, such as hero images (`image_id`), category ribbons, delivery modes, class timings, spot counts, bulleted highlights, and linked WordPress detail pages (`page_id`), are stored separately and merged at runtime by `courseCode`. If an admin leaves optional fields blank, components fall back gracefully to upstream defaults.
 
+<figure>
+  <img src="{{ '/assets/images/blog/engineering-coursestream/figure-4-customisations.png' | relative_url }}" alt="Course Customisations manager in WordPress admin with per-course presentation override fields such as category label, delivery mode, spots, class time and hero image" width="1280" height="624" loading="lazy" decoding="async">
+  <figcaption>Figure 4: Course Customisations Manager</figcaption>
+</figure>
+
 **Chronological Flattening & Fee Normalisation:** In `[csar_course_details]`, nested campus and intake structures are flattened into individual rows sorted chronologically by `startDate`, while the From $... summary calculates the lowest positive `totalFee` across active campuses.
+
+<figure>
+  <img src="{{ '/assets/images/blog/engineering-coursestream/figure-5-ticker.png' | relative_url }}" alt="Live ticker shortcode preview showing horizontally scrolling course cards with dates, campus, spots, class time and price" width="1280" height="583" loading="lazy" decoding="async">
+  <figcaption>Figure 5: Course Ticker Marquee (`[csar_course_ticker]`) with horizontal marquee, dynamic scroll speed and course code filtering</figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/images/blog/engineering-coursestream/figure-6-catalogue-grid.png' | relative_url }}" alt="Live catalogue grid shortcode preview showing responsive course cards with hero images, prices, class times and campus intake tables" width="1280" height="1010" loading="lazy" decoding="async">
+  <figcaption>Figure 6: Course Catalogue Grid (`[csar_courses_grid]`): multi-column responsive course cards with live campus intake summary tables</figcaption>
+</figure>
 
 ## Architectural Decisions
 
@@ -87,6 +119,11 @@ function csar_get_location_course_map(): array
 
 Publishing the plugin to the official WordPress.org Plugin Directory involved both automated static analysis (PCP / Plugin Check) and manual line-by-line review by the WordPress Plugins Team volunteers.
 
+<figure>
+  <img src="{{ '/assets/images/blog/engineering-coursestream/figure-7-review-timeline.svg' | relative_url }}" alt="Diagram of four WordPress.org review obstacles — generic naming, unescaped filter returns, SVG and SVN archive issues, grid layout problems — and their resolutions" width="470" height="494" loading="lazy" decoding="async">
+  <figcaption>Figure 7: Review obstacles and resolutions</figcaption>
+</figure>
+
 ### 1. Branding, Prefixing & Slug Alignment (Nov 19 – Dec 1)
 
 **What happened:** The initial submission under `rto-api` triggered automated pre-review warnings: the slug was too generic, several documented filter hooks were not yet wired into the execution path, and a `/platform` REST endpoint exposed raw upstream configuration fields.
@@ -98,6 +135,11 @@ Publishing the plugin to the official WordPress.org Plugin Directory involved bo
 **What happened:** During manual volunteer review, the reviewer flagged that `Shortcode.php`, `ShortcodeCourses.php`, and `ShortcodeCourseDetails.php` returned filtered HTML (`csar_*_output_html`) directly without sanitization.
 
 **Solution:** I wrapped all three filtered HTML return paths in `wp_kses_post()` and requested the permalink slug update to `coursestream-for-australian-rto` so the directory slug matched the plugin's text domain. Approval was granted on December 8.
+
+<figure>
+  <img src="{{ '/assets/images/blog/engineering-coursestream/figure-8-wordpress-org-listing.png' | relative_url }}" alt="WordPress.org directory listing for CourseStream for Australian RTO showing the plugin banner, description and version details" width="1192" height="1010" loading="lazy" decoding="async">
+  <figcaption>Figure 8: WordPress.org directory listing</figcaption>
+</figure>
 
 ### 3. Production SVN Release Hygiene (v1.1.0 → v1.1.1)
 
