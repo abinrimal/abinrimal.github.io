@@ -1,11 +1,15 @@
 <header class="site-header">
   <div class="container nav-wrap">
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="site-title" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} — home">
+      <span class="site-title__name">{{ site.title }}</span>
+      <span class="site-title__role">Software Engineer · Backend &amp; Cloud</span>
+    </a>
     <nav class="site-nav" aria-label="Primary navigation">
-      <a href="{{ '/' | relative_url }}">Home</a>
-      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/#featured-projects' | relative_url }}">Work</a>
+      <a href="{{ '/blog/' | relative_url }}">Writing</a>
       <a href="{{ '/about/' | relative_url }}">About</a>
       <a href="{{ '/contact/' | relative_url }}">Contact</a>
+      <a class="site-nav__cv" href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">CV</a>
     </nav>
   </div>
 </header>

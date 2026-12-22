@@ -7,23 +7,23 @@ layout: default
 ════════════════════════════════════════════ -->
 <section class="hero" aria-label="Introduction">
   <div class="container">
-    <p class="hero-kicker" aria-label="Roles">
-      <span>Backend Engineer</span>
+    <p class="hero-kicker" aria-label="Role">
+      <span>Software Engineer</span>
       <span class="kicker-dot" aria-hidden="true">·</span>
-      <span>Cloud Engineer</span>
+      <span>Backend &amp; Cloud Engineering</span>
       <span class="kicker-dot" aria-hidden="true">·</span>
-      <span>Cybersecurity Engineer</span>
+      <span>Sydney, Australia</span>
     </p>
 
-    <h1 class="hero-headline">Building secure backend<br>systems that scale.</h1>
-
-    <p class="hero-name">Abin Rimal</p>
-
-    <p class="hero-stack">· DevOps Python · FastAPI · AWS · Docker · PostgreSQL </p>
+    <h1 class="hero-headline">Abin Rimal</h1>
 
     <p class="hero-body">
-      I design and build production-grade backend systems, cloud infrastructure, and cybersecurity tooling — with a focus on reliability, automation, and threat resilience.
+      I build backend systems, APIs, web applications, and cloud
+      infrastructure — production software that has to stay reliable,
+      secure, and maintainable after it ships.
     </p>
+
+    <p class="hero-stack">Python · FastAPI · PostgreSQL · AWS · Docker</p>
 
     <ul class="hero-signals" aria-label="Professional signals">
       <li>
@@ -40,18 +40,18 @@ layout: default
         </svg>
         ACS Skills Assessment Verified
       </li>
-      <li>
-        <svg class="signal-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.5"/>
-          <path d="M4.5 7L6.5 9L9.5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        Open to Web Developer &amp; Backend Developer Roles
-      </li>
     </ul>
 
     <div class="hero-actions">
-      <a class="btn btn-primary" href="{{ '/#featured-projects' | relative_url }}">View Projects</a>
-      <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">Read Blog</a>
+      <a class="btn btn-primary" href="{{ '/#featured-projects' | relative_url }}">View selected work</a>
+      <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">Read technical writing</a>
+      <a class="btn btn-ghost" href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">CV on LinkedIn</a>
+    </div>
+
+    <div class="hero-social" aria-label="Social links">
+      <a href="{{ site.author.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:{{ site.author.email }}">Email</a>
     </div>
 
   </div>
@@ -64,40 +64,27 @@ layout: default
   <div class="container">
     <p class="section-eyebrow">Technology Stack</p>
     <div class="badge-row" role="list" aria-label="Technologies">
-      <!-- Languages -->
       <span class="tech-badge" role="listitem">Python</span>
       <span class="tech-badge" role="listitem">JavaScript</span>
       <span class="tech-badge" role="listitem">PHP</span>
       <span class="tech-badge" role="listitem">Bash</span>
-
-      <!-- Frameworks & Libraries -->
       <span class="tech-badge" role="listitem">FastAPI</span>
       <span class="tech-badge" role="listitem">Next.js</span>
       <span class="tech-badge" role="listitem">Laravel</span>
       <span class="tech-badge" role="listitem">Node.js</span>
-
-      <!-- Cloud & DevOps -->
       <span class="tech-badge" role="listitem">AWS (EC2 · S3 · IAM)</span>
       <span class="tech-badge" role="listitem">Docker</span>
       <span class="tech-badge" role="listitem">GitHub Actions</span>
       <span class="tech-badge" role="listitem">CI/CD</span>
-
-      <!-- Databases -->
       <span class="tech-badge" role="listitem">PostgreSQL</span>
       <span class="tech-badge" role="listitem">MySQL</span>
       <span class="tech-badge" role="listitem">MongoDB</span>
-
-      <!-- Systems & Security -->
       <span class="tech-badge" role="listitem">Linux (Ubuntu)</span>
       <span class="tech-badge" role="listitem">Snort IDS</span>
       <span class="tech-badge" role="listitem">OWASP Top 10</span>
       <span class="tech-badge" role="listitem">IAM / RBAC</span>
-
-      <!-- CMS & eCommerce -->
       <span class="tech-badge" role="listitem">Shopify (Liquid)</span>
       <span class="tech-badge" role="listitem">WordPress</span>
-
-      <!-- Tools -->
       <span class="tech-badge" role="listitem">Git</span>
       <span class="tech-badge" role="listitem">Scikit-learn</span>
     </div>
@@ -109,8 +96,8 @@ layout: default
 ════════════════════════════════════════════ -->
 <section class="writing-section" aria-label="Technical writing">
   <div class="container">
-    <p class="section-eyebrow">Recent Blogs</p>
-    <h2 class="section-heading">Technical Writings</h2>
+    <p class="section-eyebrow">Recent Writing</p>
+    <h2 class="section-heading">Technical writing</h2>
     <div class="post-grid">
       {% for post in site.posts limit:3 %}
       <article class="post-card {% if forloop.first %}post-card--featured{% endif %}" aria-label="{{ post.title }}">
@@ -131,17 +118,19 @@ layout: default
       {% endfor %}
     </div>
     <div class="writing-footer">
-      <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">All Articles →</a>
+      <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">All articles →</a>
     </div>
   </div>
 </section>
+
 <!-- ═══════════════════════════════════════════
      FEATURED PROJECTS
+     (Case-study pages and final ordering: Stage 2)
 ════════════════════════════════════════════ -->
 <section id="featured-projects" class="projects-section" aria-label="Featured projects">
   <div class="container">
     <p class="section-eyebrow">Featured Projects</p>
-    <h2 class="section-heading">Work that demonstrates depth.</h2>
+    <h2 class="section-heading">Selected work</h2>
     <div class="project-grid">
 
       <article class="project-card" aria-label="Hybrid Honeypot System">
@@ -238,15 +227,15 @@ layout: default
 ════════════════════════════════════════════ -->
 <section class="timeline-section" aria-label="Engineering timeline">
   <div class="container">
-    <p class="section-eyebrow">Engineering Timeline</p>
+    <p class="section-eyebrow">Professional Experience</p>
     <h2 class="section-heading">How I got here.</h2>
     <ol class="timeline" aria-label="Career milestones">
       <li class="timeline__item">
         <div class="timeline__marker" aria-hidden="true"></div>
         <div class="timeline__content">
-          <p class="timeline__label">Foundation</p>
-          <h3 class="timeline__title">Master of Information Technology</h3>
-          <p class="timeline__body">Built deep foundations in distributed systems, cybersecurity, and cloud architecture at postgraduate level.</p>
+          <p class="timeline__label">Production Engineering · Seven Years</p>
+          <h3 class="timeline__title">Prabidhi Labs — Software Engineer</h3>
+          <p class="timeline__body">Backend development, infrastructure management, and security operations across a large portfolio of production web systems in Kathmandu — the foundation of my production engineering practice.</p>
         </div>
       </li>
       <li class="timeline__item">
@@ -273,20 +262,12 @@ layout: default
           <p class="timeline__body">Architecting and shipping a FastAPI microservices platform with AWS deployment, containerized with Docker and GitHub Actions CI/CD.</p>
         </div>
       </li>
-      <li class="timeline__item">
-        <div class="timeline__marker" aria-hidden="true"></div>
-        <div class="timeline__content">
-          <p class="timeline__label">Client Delivery</p>
-          <h3 class="timeline__title">Zeal Digital</h3>
-          <p class="timeline__body">Website Project Manager &amp; Developer delivering website and e-commerce projects end to end, with custom WordPress plugins, PHP/JavaScript solutions and Shopify theme work.</p>
-        </div>
-      </li>
       <li class="timeline__item timeline__item--current">
         <div class="timeline__marker timeline__marker--current" aria-hidden="true"></div>
         <div class="timeline__content">
-          <p class="timeline__label">Next Step</p>
-          <h3 class="timeline__title">Open to Opportunities</h3>
-          <p class="timeline__body">Seeking a web developer or backend developer role where I can build and ship production systems.</p>
+          <p class="timeline__label">Current Role · Client Delivery</p>
+          <h3 class="timeline__title">Zeal Digital</h3>
+          <p class="timeline__body">Website Project Manager &amp; Developer delivering website and e-commerce projects end to end, with custom WordPress plugins, PHP/JavaScript solutions and Shopify theme work.</p>
         </div>
       </li>
     </ol>
@@ -298,7 +279,7 @@ layout: default
 ════════════════════════════════════════════ -->
 <section class="areas-section" aria-label="Focus areas">
   <div class="container">
-    <p class="section-eyebrow">Focus Areas</p>
+    <p class="section-eyebrow">Technical Expertise</p>
     <h2 class="section-heading">Where I go deep.</h2>
     <div class="areas-grid">
 
@@ -345,15 +326,13 @@ layout: default
   </div>
 </section>
 
-
-
 <!-- ═══════════════════════════════════════════
      PROFESSIONAL CREDENTIALS
 ════════════════════════════════════════════ -->
 <section class="credentials-section" aria-label="Professional credentials">
   <div class="container">
-    <p class="section-eyebrow">Professional Credentials</p>
-    <h2 class="section-heading">Verified and committed.</h2>
+    <p class="section-eyebrow">Credentials</p>
+    <h2 class="section-heading">Education and assessment</h2>
     <div class="credentials-grid">
 
       <article class="credential-card">
@@ -379,8 +358,8 @@ layout: default
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
         </div>
         <h3 class="credential-card__title">Based in Sydney, Australia</h3>
-        <p class="credential-card__body">Available for on-site, hybrid, or remote roles across Backend, Cloud, Cybersecurity, and DevOps.</p>
-        <span class="credential-badge">Available</span>
+        <p class="credential-card__body">Working in backend engineering, cloud infrastructure, and security-conscious system design.</p>
+        <span class="credential-badge">Sydney</span>
       </article>
     </div>
   </div>
@@ -411,27 +390,23 @@ layout: default
 </section>
 
 <!-- ═══════════════════════════════════════════
-     CALL TO ACTION
+     CONTACT INVITATION
 ════════════════════════════════════════════ -->
-<section class="cta-section" aria-label="Call to action">
+<section class="cta-section" aria-label="Contact">
   <div class="container">
-    <p class="section-eyebrow">What's next</p>
-    <h2 class="cta-heading">Let's build something great.</h2>
+    <p class="section-eyebrow">Contact</p>
+    <h2 class="cta-heading">Let's talk engineering.</h2>
     <p class="cta-body">
-      I'm currently seeking opportunities in backend engineering, cloud, cybersecurity, and DevOps. If you're building something that needs to be reliable, secure, and maintainable — let's talk.
+      If you're building something that needs to be reliable, secure, and
+      maintainable — or you want to discuss backend systems, cloud
+      infrastructure, or security-conscious design — I'd be glad to hear
+      from you.
     </p>
-    <div class="cta-disciplines" aria-label="Opportunity areas">
-      <span>Backend Engineering</span>
-      <span>Cloud Engineering</span>
-      <span>Cybersecurity</span>
-      <span>DevOps</span>
-    </div>
     <div class="cta-actions">
-      <a class="btn btn-primary" href="{{ '/#featured-projects' | relative_url }}">View Projects</a>
-      <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">Read Blog</a>
-      <a class="btn btn-ghost" href="https://github.com/abinrimal" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/in/abinrimal" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a class="btn btn-ghost" href="mailto:abinrimal7@gmail.com">Email</a>
+      <a class="btn btn-primary" href="{{ '/contact/' | relative_url }}">Get in touch</a>
+      <a class="btn btn-ghost" href="{{ site.author.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="btn btn-ghost" href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="btn btn-ghost" href="mailto:{{ site.author.email }}">Email</a>
     </div>
   </div>
 </section>

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Contact
+description: "Get in touch with Abin Rimal, a software engineer in Sydney, Australia, working in backend and cloud engineering."
 permalink: /contact/
 ---
 
@@ -26,5 +27,3 @@ Use the form below to get in touch.
 
   <button class="button" type="submit">Send Message</button>
 </form>
-
-

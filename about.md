@@ -1,16 +1,18 @@
 ---
 layout: page
 title: About
+description: "About Abin Rimal — a software engineer in Sydney, Australia, specialising in backend and cloud engineering, with seven years at Prabidhi Labs building and operating production web systems."
 permalink: /about/
 ---
 
 ## Who I Am
 
-I'm Abin Rimal — a backend and cybersecurity engineer based in Sydney, Australia.
+I'm Abin Rimal — a software engineer based in Sydney, Australia, specialising in backend and cloud engineering.
 
 I build systems that have to work: APIs that stay fast under pressure, infrastructure that deploys predictably, and security tooling that catches what gets through. That combination of backend engineering, cloud operations, and defensive systems isn't a pivot — it's the direction I've been moving for the past seven years, across two countries and several production environments.
 
 I completed a Master of Information Technology with a Cybersecurity specialisation at CIHE Australia in 2026.
+
 ---
 
 ## My Engineering Journey
@@ -60,22 +62,23 @@ On the development side, I build custom WordPress functionality, including a pub
 
 Being technically involved while managing projects gives me a different perspective. I understand the challenges developers face, the expectations clients have and the importance of bringing both together. For me, successful project delivery isn't just about launching a website — it's about building something that works, serves its purpose and delivers real value to the business.
 
-**Warrimoo Kitchens — ICT Security and Systems Support**
-Sydney, Australia
+**Prabidhi Labs — Software Engineer**
+Kathmandu, Nepal · Seven years
 
-Hands-on ICT security and systems work in an Australian business context. This role grounded my security knowledge in practical operational concerns: device management, access control, network security, and the kind of systems support that keeps a business running without interruption.
+My time at Prabidhi Labs was the foundation of everything that followed. I worked on backend development, infrastructure management, and security operations for a large and varied portfolio of production web systems. Managing more than a hundred live environments means confronting the full range of problems that don't appear in controlled settings: cascading failures, security incidents, deployment complexity, and clients who need things fixed now.
+
+I developed strong instincts for production reliability here. I also developed a habit of understanding what was actually happening in a system rather than treating symptoms — a habit that eventually led me toward cybersecurity research.
 
 **Australian Refugee Volunteers Inc. — Volunteer Web Developer**
 Sydney, Australia
 
 Contributed to a production platform built with Next.js, PostgreSQL, and a headless CMS. This was collaborative, open-source-style development in a real-world setting, with real users depending on the output. It was also my first substantial professional experience in the Australian tech ecosystem.
 
-**Prabidhi Labs — Software Engineer**
-Kathmandu · Nepal · Seven years
+**Warrimoo Kitchens — ICT Security and Systems Support**
+Sydney, Australia
 
-My time at Prabidhi Labs was the foundation of everything that followed. I worked on backend development, infrastructure management, and security operations for a large and varied portfolio of production web systems. Managing more than a hundred live environments means confronting the full range of problems that don't appear in controlled settings: cascading failures, security incidents, deployment complexity, and clients who need things fixed now.
+Hands-on ICT security and systems work in an Australian business context. This role grounded my security knowledge in practical operational concerns: device management, access control, network security, and the kind of systems support that keeps a business running without interruption.
 
-I developed strong instincts for production reliability here. I also developed a habit of understanding what was actually happening in a system rather than treating symptoms — a habit that eventually led me toward cybersecurity research.
 ---
 
 ## Research and Cybersecurity
@@ -108,7 +111,7 @@ I'm drawn to distributed systems, automation, and the security properties that e
 
 ## Looking Ahead
 
-I'm looking for a web developer or backend developer role in Australia. I bring seven years of production engineering experience, a current role delivering client websites and e-commerce projects, and a security-first approach to everything I build. Platform engineering and AI-assisted software development are areas I'm actively moving into.
+I bring seven years of production engineering experience, a current role delivering client websites and e-commerce projects, and a security-first approach to everything I build. Platform engineering and AI-assisted software development are areas I'm actively moving into.
 
 I want to build and maintain systems that people depend on, from APIs and integrations to the sites and platforms built on top of them. I want to keep building things that have to work.
 
@@ -118,4 +121,4 @@ I want to build and maintain systems that people depend on, from APIs and integr
 
 If you're building something that requires serious backend engineering, reliable cloud infrastructure, or security-conscious system design, I'd be glad to talk.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/abinrimal) · [Download Resume](#)
+[Connect on LinkedIn](https://www.linkedin.com/in/abinrimal) · [CV on LinkedIn](https://www.linkedin.com/in/abinrimal) · [Contact me](/contact/)
