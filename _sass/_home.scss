@@ -5,6 +5,7 @@
 // ─────────────────────────────────────────────
 
 .anchor-alias { display: block; height: 0; }
+.section-standfirst { color: var(--muted); font-size: var(--text-lg); margin: 0.75rem 0 0; max-width: 62ch; }
 .section-number {
   font-family: var(--font-mono);
   color: var(--teal-700);
