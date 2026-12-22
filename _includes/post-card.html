@@ -1,8 +1,10 @@
 <article class="post-card" aria-labelledby="post-card-{{ include.post.slug }}">
   {% assign post = include.post %}
+  {% if post.cover_image %}
   <a class="post-card__media" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
     {% include article-cover.html post=post %}
   </a>
+  {% endif %}
   <div class="post-card__body">
     {% if post.categories.size > 0 %}
       <p class="post-card__angle">{{ post.categories | first }}</p>

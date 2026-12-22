@@ -165,6 +165,11 @@
   align-items: center;
   margin: 2.5rem 0 2rem;
 }
+// Text-led featured layout when no genuine cover image exists yet.
+.featured-article--no-cover {
+  grid-template-columns: minmax(0, 46rem);
+}
+
 .featured-article__label {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
@@ -205,5 +210,5 @@
 }
 
 // Polish: anchor offset for sticky header, image rendering
-section[id] { scroll-margin-top: 5.5rem; }
+section[id] { scroll-margin-top: 6rem; }
 .media-frame img, .article-cover img { image-rendering: auto; }

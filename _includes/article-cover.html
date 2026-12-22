@@ -3,10 +3,4 @@
 <figure class="article-cover">
   <img src="{{ cover_post.cover_image | relative_url }}" alt="{{ cover_post.cover_alt | default: cover_post.title }}" width="1200" height="675" {% if include.eager %}loading="eager"{% else %}loading="lazy"{% endif %} decoding="async">
 </figure>
-{% else %}
-<div class="article-cover article-cover--designed" aria-hidden="true">
-  <span class="article-cover__category">{{ cover_post.categories | first | default: "Technical Writing" }}</span>
-  <span class="article-cover__title">{{ cover_post.title }}</span>
-  <span class="article-cover__brand">Abin Rimal · Technical Writing</span>
-</div>
 {% endif %}

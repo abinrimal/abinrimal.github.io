@@ -15,31 +15,6 @@
   border: 1px solid var(--border);
   background: var(--navy-900);
 }
-.article-cover--designed {
-  aspect-ratio: 16 / 9;
-  border-radius: var(--radius-lg);
-  background: var(--navy-900);
-  color: #f5f1e8;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 1.4rem;
-  overflow: hidden;
-}
-.article-cover__category {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--teal-300);
-}
-.article-cover__title {
-  font-family: var(--font-serif);
-  font-size: clamp(1.3rem, 2.6vw, 2rem);
-  line-height: 1.15;
-  font-weight: 600;
-}
-.article-cover__brand { color: var(--muted-on-navy); font-size: var(--text-xs); font-family: var(--font-mono); letter-spacing: 0.08em; }
 
 // Listing
 .blog-hero { padding: var(--space-5) 0 var(--space-3); }
@@ -62,8 +37,7 @@
   margin: 0 0 1.5rem;
 }
 .post-card__media { display: block; text-decoration: none; }
-.post-card__media .article-cover img,
-.post-card__media .article-cover--designed { border-radius: var(--radius-md) var(--radius-md) 0 0; border: 0; }
+.post-card__media .article-cover img { border-radius: var(--radius-md) var(--radius-md) 0 0; border: 0; }
 .post-card__body { padding: 1.4rem; }
 
 // Article
@@ -73,7 +47,7 @@
   height: 3px;
   width: 0;
   background: var(--teal-400);
-  z-index: 1500;
+  z-index: 1100;
 }
 .article-header { padding: var(--space-5) 0 var(--space-3); }
 .article-header__category {
@@ -94,7 +68,7 @@
 .article-header__standfirst { color: var(--ink-soft); font-size: var(--text-xl); line-height: 1.55; max-width: 62ch; }
 .article-header__meta { color: var(--muted); font-size: var(--text-sm); margin-top: 1.2rem; }
 .article-cover--hero { margin: 2rem 0 0; }
-.article-cover--hero img, .article-cover--hero.article-cover--designed { aspect-ratio: 21 / 9; }
+.article-cover--hero img { aspect-ratio: 21 / 9; }
 .article-cover figcaption { color: var(--muted); font-size: var(--text-xs); margin-top: 0.6rem; }
 
 .article-layout { display: block; padding-bottom: var(--space-5); }
@@ -107,7 +81,7 @@
 }
 .article-toc {
   position: sticky;
-  top: 6rem;
+  top: 6.5rem;
   font-size: var(--text-sm);
 }
 .article-toc__label {
@@ -138,9 +112,9 @@
   font-size: 1.9rem;
   font-weight: 600;
   margin: 2.6rem 0 1rem;
-  scroll-margin-top: 6rem;
+  scroll-margin-top: 6.5rem;
 }
-.article-body h3 { font-size: 1.3rem; margin: 2rem 0 0.8rem; scroll-margin-top: 6rem; }
+.article-body h3 { font-size: 1.3rem; margin: 2rem 0 0.8rem; scroll-margin-top: 6.5rem; }
 .article-body .heading-anchor {
   opacity: 0;
   margin-left: 0.4rem;
@@ -284,7 +258,7 @@
   }
   .article-toc__list { display: none; margin-top: 0.8rem; }
   .article-toc.is-open .article-toc__list { display: block; }
-  .article-cover--hero img, .article-cover--hero.article-cover--designed { aspect-ratio: 16 / 9; }
+  .article-cover--hero img { aspect-ratio: 16 / 9; }
 }
 @media (max-width: 640px) {
   .post-nav { grid-template-columns: 1fr; }
@@ -299,7 +273,6 @@
 // Post cards with cover media (override Stage 1 padded card)
 .post-card { padding: 0; overflow: hidden; gap: 0; }
 .post-card__body { display: flex; flex-direction: column; gap: 0.55rem; flex: 1; }
-.post-card__media .article-cover__title { font-size: 1.35rem; }
 
 // Polish: long-word/code overflow safety on small screens
 .article-body { overflow-wrap: break-word; }

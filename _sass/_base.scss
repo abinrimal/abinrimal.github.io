@@ -2,6 +2,12 @@
 
 html {
   scroll-behavior: smooth;
+  // Offset anchor targets for the sticky header.
+  scroll-padding-top: 6rem;
+}
+
+@media (max-width: 860px) {
+  html { scroll-padding-top: 5.25rem; }
 }
 
 html, body {

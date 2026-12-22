@@ -8,10 +8,12 @@
     {% unless featured %}{% assign featured = site.posts | first %}{% endunless %}
 
     {% if featured %}
-    <article class="featured-article" aria-labelledby="featured-article-title">
+    <article class="featured-article{% unless featured.cover_image %} featured-article--no-cover{% endunless %}" aria-labelledby="featured-article-title">
+      {% if featured.cover_image %}
       <div class="featured-article__media">
         {% include article-cover.html post=featured %}
       </div>
+      {% endif %}
       <div class="featured-article__body">
         <p class="featured-article__label">Featured article{% if featured.categories.size > 0 %} · {{ featured.categories | first }}{% endif %}</p>
         <h3 id="featured-article-title" class="featured-article__title">

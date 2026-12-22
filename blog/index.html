@@ -20,10 +20,12 @@ permalink: /blog/
   {% if paginator.page == 1 and featured %}
   <section class="blog-featured" aria-labelledby="blog-featured-title">
     <p class="blog-section-label">Featured article</p>
-    <article class="featured-article">
+    <article class="featured-article{% unless featured.cover_image %} featured-article--no-cover{% endunless %}">
+      {% if featured.cover_image %}
       <div class="featured-article__media">
         {% include article-cover.html post=featured eager=true %}
       </div>
+      {% endif %}
       <div class="featured-article__body">
         <p class="featured-article__label">{{ featured.categories | first | default: "Technical Writing" }}</p>
         <h2 id="blog-featured-title" class="featured-article__title">

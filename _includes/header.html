@@ -4,12 +4,18 @@
       <span class="site-title__name">{{ site.title }}</span>
       <span class="site-title__role">Software Engineer · Backend &amp; Cloud</span>
     </a>
-    <nav class="site-nav" aria-label="Primary navigation">
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span class="nav-toggle__label">Menu</span>
+      <span class="nav-toggle__icon" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+    <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
       <a href="{{ '/#work' | relative_url }}">Work</a>
       <a href="{{ '/#experience' | relative_url }}">Experience</a>
-      <a href="{{ '/blog/' | relative_url }}">Writing</a>
-      <a href="{{ '/about/' | relative_url }}">About</a>
-      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' or page.layout == 'post' or page.url contains '/categories/' %} class="is-active" aria-current="page"{% endif %}>Writing</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} class="is-active" aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} class="is-active" aria-current="page"{% endif %}>Contact</a>
       <a class="site-nav__cv" href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </nav>
   </div>

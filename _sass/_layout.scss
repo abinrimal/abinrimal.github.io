@@ -59,9 +59,13 @@ section + section { border-top: 1px solid var(--border); }
 // ── Header ────────────────────────────────────
 
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   background: var(--navy-900);
   color: var(--paper);
   border-bottom: 1px solid var(--border-on-navy);
+  box-shadow: 0 1px 12px rgba(8, 24, 38, 0.18);
 }
 
 .nav-wrap {
@@ -124,10 +128,18 @@ section + section { border-top: 1px solid var(--border); }
   border-bottom: 2px solid transparent;
 }
 
-.site-nav a:hover {
+.site-nav a:hover,
+.site-nav a:focus-visible {
   color: var(--teal-300);
   border-bottom-color: var(--teal-400);
 }
+
+.site-nav a.is-active {
+  color: var(--teal-300);
+  border-bottom-color: var(--teal-400);
+}
+
+.nav-toggle { display: none; }
 
 .site-nav .site-nav__cv {
   border: 1px solid var(--border-on-navy);
@@ -180,7 +192,7 @@ section + section { border-top: 1px solid var(--border); }
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.4rem 1.1rem;
+  gap: 0.55rem 1.1rem;
   margin: 0 0 var(--space-3);
   line-height: 1.35;
 }
@@ -204,6 +216,8 @@ section + section { border-top: 1px solid var(--border); }
 .hero-identity__location {
   font-size: 1rem;
   color: var(--muted-on-navy);
+  padding-left: 1.1rem;
+  border-left: 1px solid var(--border-on-navy);
 }
 
 .hero-name {
@@ -265,27 +279,6 @@ section + section { border-top: 1px solid var(--border); }
   gap: 0.7rem;
   margin-top: var(--space-4);
 }
-
-.hero-social {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 0.5rem;
-  margin-top: var(--space-2);
-}
-
-.hero-social a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  font-size: 0.92rem;
-  font-weight: 550;
-  color: #d7e3ef;
-  text-decoration: none;
-  padding: 0.3rem 0.5rem;
-  border-radius: var(--radius-sm);
-}
-
-.hero-social a:hover { color: var(--teal-300); }
 
 .hero-links {
   margin-top: var(--space-2);
@@ -436,14 +429,117 @@ hr {
   .cta-section { padding: var(--space-5) 0; }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 1024px) {
+  .site-nav { gap: 1rem; }
+  .site-nav a { font-size: 0.9rem; }
+}
+
+// Mobile / tablet navigation: brand + hamburger toggle in the
+// sticky header, links in an aligned panel below it. Without JS
+// the panel stays visible in flow so navigation still works;
+// with JS (.js on <html>) it collapses behind the toggle.
+@media (max-width: 860px) {
   .nav-wrap {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-2);
+    flex-wrap: wrap;
+    padding: 0.85rem 0;
+    gap: 0.5rem 1rem;
   }
 
-  .site-nav { gap: 1rem; }
+  .js .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-height: 44px;
+    min-width: 44px;
+    margin-left: auto;
+    padding: 0.5rem 0.85rem;
+    background: transparent;
+    border: 1px solid var(--border-on-navy);
+    border-radius: 999px;
+    color: var(--paper);
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .js .nav-toggle:hover,
+  .js .nav-toggle:focus-visible {
+    color: var(--teal-300);
+    border-color: var(--teal-400);
+  }
+
+  .nav-toggle__icon {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .nav-toggle__icon span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: currentColor;
+    border-radius: 2px;
+  }
+
+  .site-nav {
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding-top: 0.5rem;
+  }
+
+  .js .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 0.5rem 4% 1rem;
+    background: var(--navy-900);
+    border-bottom: 1px solid var(--border-on-navy);
+    box-shadow: 0 16px 24px rgba(8, 24, 38, 0.28);
+  }
+
+  .js .site-nav.is-open { display: flex; }
+
+  .site-nav a {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0.65rem 0.25rem;
+    font-size: 1rem;
+    border-bottom: 1px solid var(--border-on-navy);
+  }
+
+  .site-nav a:hover,
+  .site-nav a:focus-visible,
+  .site-nav a.is-active {
+    border-bottom-color: var(--teal-400);
+  }
+
+  .site-nav .site-nav__cv {
+    align-self: flex-start;
+    margin-top: 0.85rem;
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--border-on-navy);
+  }
+
+  .hero-identity {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+
+  .hero-identity__location {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 720px) {
   .section { padding: var(--space-4) 0; }
 
   .stack-section,
