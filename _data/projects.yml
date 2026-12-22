@@ -14,6 +14,8 @@
   image_alt: "Diagram showing external API data flowing through the plugin mapping layer into shortcode output on a WordPress page"
   image_caption: "Integration flow: external API → mapping layer → shortcode output."
   links:
+    - label: "Read case study"
+      url: "/work/coursestream-for-australian-rto/"
     - label: "View on WordPress.org"
       url: "https://wordpress.org/plugins/coursestream-for-australian-rto/"
       external: true

@@ -1,0 +1,116 @@
+// ─────────────────────────────────────────────
+// CASE STUDY — editorial project pages under /work/.
+// Reuses the article system (paper, serif headings,
+// hairlines, figure captions); body copy uses
+// .article-body so prose/figure styles carry over.
+// ─────────────────────────────────────────────
+
+.case-study { background: var(--paper); padding-bottom: var(--space-5); }
+
+.case-study__header { padding: var(--space-5) 0 var(--space-3); }
+.case-study__eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal-700);
+  margin: 0;
+}
+.case-study__title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 0.8rem 0 1rem;
+  max-width: 22ch;
+}
+.case-study__standfirst {
+  color: var(--ink-soft);
+  font-size: var(--text-xl);
+  line-height: 1.55;
+  max-width: 62ch;
+  margin: 0;
+}
+.case-study__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.6rem;
+}
+.case-study__actions .btn { min-height: 48px; }
+
+// At a glance: hairline definition grid, no cards.
+.case-study__glance {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 1.6rem 0;
+  margin: var(--space-4) 0;
+}
+.case-study__glance-title {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal-700);
+  margin: 0 0 1.2rem;
+}
+.case-study__glance-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem 3rem;
+  margin: 0;
+}
+.case-study__glance-item { min-width: 0; }
+.case-study__glance-item dt {
+  font-weight: 700;
+  color: var(--navy-900);
+  margin-bottom: 0.3rem;
+}
+.case-study__glance-item dd {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+// Body column matches the article measure; figures
+// already scale via .article-body figure img rules.
+.case-study__body { margin: 0 auto; }
+.case-study__body > * { min-width: 0; }
+
+.case-study__stack {
+  max-width: 72ch;
+  margin: var(--space-4) auto 0;
+  border-top: 1px solid var(--border);
+  padding-top: 1.6rem;
+}
+.case-study__stack h2 {
+  font-family: var(--font-serif);
+  font-size: 1.9rem;
+  font-weight: 600;
+  margin: 0 0 1rem;
+}
+
+.case-study__footer-nav {
+  max-width: 72ch;
+  margin: var(--space-4) auto 0;
+  border-top: 1px solid var(--border);
+  padding-top: 1.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  justify-content: space-between;
+}
+.case-study__footer-nav a {
+  font-weight: 600;
+  color: var(--teal-700);
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.case-study__footer-nav a:hover { text-decoration: underline; }
+
+@media (max-width: 720px) {
+  .case-study__glance-list { grid-template-columns: minmax(0, 1fr); }
+  .case-study__footer-nav { flex-direction: column; }
+}
