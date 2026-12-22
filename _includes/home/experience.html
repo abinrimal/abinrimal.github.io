@@ -1,7 +1,7 @@
 <section id="experience" class="experience-section" aria-labelledby="experience-heading">
   <div class="container">
     <p class="section-eyebrow"><span class="section-number">02</span> Professional Experience</p>
-    <h2 id="experience-heading" class="section-heading">Experience before credentials.</h2>
+    <h2 id="experience-heading" class="section-heading">Experience</h2>
 
     <ol class="experience-list">
       {% for job in site.data.experience %}
@@ -9,7 +9,7 @@
         <div class="experience-item__meta">
           <p class="experience-item__label">{{ job.label }}</p>
           {% if job.period != "" %}<p class="experience-item__period">{{ job.period }}</p>{% endif %}
-          <p class="experience-item__location">{{ job.location }}</p>
+          {% if job.location != "" %}<p class="experience-item__location">{{ job.location }}</p>{% endif %}
         </div>
         <div class="experience-item__body">
           <h3 class="experience-item__title">{{ job.organisation }} <span class="experience-item__role">— {{ job.role }}</span></h3>

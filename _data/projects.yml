@@ -4,9 +4,9 @@
 # to destinations that already exist.
 - slug: wordpress-api-plugin
   number: "01"
-  context: "Published product · WordPress"
-  title: "WordPress API Integration Plugin"
-  summary: "A published WordPress plugin that retrieves external API data and maps it into page content through shortcodes, so the same integration works across themes and page builders."
+  context: "Published product · WordPress.org"
+  title: "CourseStream — WordPress API Integration Plugin"
+  summary: "CourseStream connects WordPress to Australian RTO student management systems through their Open API. It retrieves live course, intake, and fee data and maps it into page content through shortcodes — a course ticker, catalog grid, and intake pricing table — so the same integration works across themes and page builders without duplicating data into the WordPress database. Hooks and filters let theme developers customise the data and output."
   contribution: "My contribution: designed and built the custom WordPress functionality — API retrieval, data mapping, and the shortcode interface."
   stack: ["WordPress", "PHP", "API integration", "Shortcodes"]
   status: "Published"
@@ -22,7 +22,7 @@
   number: "02"
   context: "Education platform · Microservices"
   title: "Connect Education Microservices Platform"
-  summary: "An education platform built as FastAPI microservices with PostgreSQL, containerised with Docker and delivered to AWS with CI/CD pipelines."
+  summary: "An education platform split into FastAPI microservices rather than one monolith, so services can be developed and deployed independently. PostgreSQL is the data layer, everything is containerised with Docker, and releases go to AWS through CI/CD pipelines instead of manual deployment."
   contribution: "My contribution: building the backend platform — service design, PostgreSQL schemas, containerisation, and the AWS deployment pipeline."
   stack: ["FastAPI", "Python", "PostgreSQL", "Docker", "AWS", "GitHub Actions"]
   status: "Active"
@@ -35,7 +35,7 @@
   number: "03"
   context: "Cybersecurity research · Threat detection"
   title: "Hybrid Honeypot System"
-  summary: "A multi-sensor honeypot combining SSH and web traps with Snort IDS, machine-learning anomaly detection, and a FastAPI dashboard for analysing attacker behaviour."
+  summary: "Graduate research into detecting attacker behaviour without relying on static signatures: Cowrie SSH and Glastopf web honeypots plus Snort IDS feed a log ingestion and normalisation pipeline, machine-learning anomaly detection classifies the activity, and a FastAPI dashboard surfaces the results. The hard part was making noisy, differently formatted sensor data usable in near real time."
   contribution: "My contribution: graduate research project — designed and built the system end to end, from sensor deployment and log normalisation to the ML classification pipeline and dashboard."
   stack: ["Python", "FastAPI", "Snort IDS", "Cowrie", "Scikit-learn", "PostgreSQL"]
   status: "Completed"
@@ -50,7 +50,7 @@
   number: "04"
   context: "Client delivery · Web & e-commerce"
   title: "Selected Professional Web & E-commerce Delivery"
-  summary: "Website and e-commerce projects delivered end to end — requirements, technical specification, development, QA, and launch — across WordPress and Shopify, alongside years of operating production web systems."
+  summary: "Website and e-commerce projects delivered end to end — requirements, technical specification, development, QA, and launch — across WordPress and Shopify. The engineering side is custom functionality (PHP, JavaScript, API integrations) built to fit each site, rather than assembling pages from off-the-shelf parts alone."
   contribution: "My contribution: at Zeal Digital I coordinate delivery with design, development, and SEO teams while building custom PHP and JavaScript functionality myself; at Prabidhi Labs I developed and operated production web systems directly."
   stack: ["WordPress", "Shopify", "PHP", "JavaScript", "Next.js"]
   status: "Ongoing"
