@@ -32,7 +32,11 @@
           <div class="work-row__footer">
             <span class="project-status">{{ project.status }}</span>
             {% for link in project.links %}
+            {% if link.external %}
+            <a class="work-row__link" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }} <span class="sr-only">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+            {% else %}
             <a class="work-row__link" href="{{ link.url | relative_url }}">{{ link.label }} <span aria-hidden="true">→</span></a>
+            {% endif %}
             {% endfor %}
           </div>
         </div>

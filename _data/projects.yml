@@ -7,13 +7,16 @@
   context: "Published product · WordPress"
   title: "WordPress API Integration Plugin"
   summary: "A published WordPress plugin that retrieves external API data and maps it into page content through shortcodes, so the same integration works across themes and page builders."
-  contribution: "My contribution: designed and built the custom WordPress functionality — API retrieval, data mapping, and the shortcode interface — as part of my development work at Zeal Digital."
+  contribution: "My contribution: designed and built the custom WordPress functionality — API retrieval, data mapping, and the shortcode interface."
   stack: ["WordPress", "PHP", "API integration", "Shortcodes"]
   status: "Published"
   image: "/assets/images/work/wordpress-api-plugin/architecture.svg"
   image_alt: "Diagram showing external API data flowing through the plugin mapping layer into shortcode output on a WordPress page"
   image_caption: "Integration flow: external API → mapping layer → shortcode output."
-  links: []
+  links:
+    - label: "View on WordPress.org"
+      url: "https://wordpress.org/plugins/coursestream-for-australian-rto/"
+      external: true
 
 - slug: connect-education
   number: "02"

@@ -81,6 +81,19 @@ section + section { border-top: 1px solid var(--border); }
   line-height: 1.25;
 }
 
+// Scoped hover/focus so the brand stays legible on navy:
+// without this, the global a:hover (navy-800) wins on
+// specificity and the name blends into the header.
+.site-title:hover,
+.site-title:focus-visible {
+  color: var(--teal-300);
+}
+
+.site-title:hover .site-title__role,
+.site-title:focus-visible .site-title__role {
+  color: var(--paper);
+}
+
 .site-title__name {
   font-weight: 750;
   font-size: 1.05rem;
