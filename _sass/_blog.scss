@@ -3,17 +3,27 @@
 // Listing + article reading experience.
 // ─────────────────────────────────────────────
 
-// Covers (real image or designed fallback)
+// Blog listing + article pages sit on the same warm
+// paper as the homepage Technical Writing section;
+// the deeper sand footer band differentiates itself.
+.blog-hero, .article-header { background: var(--paper); }
+
+// Covers: contain (never crop) in a wide frame close to
+// typical banner proportions, so text-bearing covers
+// (e.g. the CourseStream banner) always fit whole.
+// Letterbox bars take the deep soft-navy, blending with
+// dark cover art instead of showing awkward white gaps.
 .article-cover { margin: 0; }
 .article-cover img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  aspect-ratio: 16 / 7;
+  object-fit: contain;
+  object-position: center;
   border-radius: var(--radius-lg);
   border: 1px solid var(--border);
-  background: var(--navy-900);
+  background: var(--navy-soft-deep);
 }
 
 // Listing
@@ -68,7 +78,7 @@
 .article-header__standfirst { color: var(--ink-soft); font-size: var(--text-xl); line-height: 1.55; max-width: 62ch; }
 .article-header__meta { color: var(--muted); font-size: var(--text-sm); margin-top: 1.2rem; }
 .article-cover--hero { margin: 2rem 0 0; }
-.article-cover--hero img { aspect-ratio: 21 / 9; }
+.article-cover--hero img { aspect-ratio: 16 / 7; }
 .article-cover figcaption { color: var(--muted); font-size: var(--text-xs); margin-top: 0.6rem; }
 
 .article-layout { display: block; padding-bottom: var(--space-5); }
@@ -299,7 +309,7 @@
   }
   .article-toc__list { display: none; margin-top: 0.8rem; }
   .article-toc.is-open .article-toc__list { display: block; }
-  .article-cover--hero img { aspect-ratio: 16 / 9; }
+  .article-cover--hero img { aspect-ratio: 16 / 7; }
 }
 @media (max-width: 720px) {
   .related-articles__grid { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-3); }

@@ -13,8 +13,10 @@
 }
 .cta-section .section-number { color: var(--teal-300); }
 
-.work-section, .expertise-section, .about-section { background: var(--paper); padding: var(--space-5) 0; }
-.experience-section, .writing-section { background: var(--surface); padding: var(--space-5) 0; }
+// Writing first: warm paper (matches blog/article pages),
+// then alternating white/paper down the homepage.
+.writing-section, .experience-section, .about-section { background: var(--paper); padding: var(--space-5) 0; }
+.work-section, .expertise-section { background: var(--surface); padding: var(--space-5) 0; }
 
 // Proof strip (approved Option A wording, in hero include)
 .proof-strip {
@@ -46,10 +48,10 @@
   width: 100%;
   height: auto;
   aspect-ratio: 8 / 5;
-  object-fit: cover;
+  object-fit: contain;
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  background: var(--navy-900);
+  background: var(--navy-soft-deep);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .work-row:hover .media-frame img {
@@ -111,7 +113,7 @@
   border-top: 1px solid var(--border);
 }
 .experience-item--primary {
-  background: var(--paper);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-left: 4px solid var(--teal-600);
   border-radius: var(--radius-md);
@@ -149,7 +151,7 @@
   margin-top: 2.5rem;
 }
 .expertise-group {
-  background: var(--surface);
+  background: var(--paper);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 1.6rem;

@@ -5,6 +5,9 @@
 // chosen to pass WCAG AA on their backgrounds:
 //   --teal-700 on --paper  ≈ 6.0:1
 //   --teal-300 on --navy-900 ≈ 9.5:1
+// Softer header/hero navy (2026-12-23, less dense):
+//   --paper on --navy-soft ≈ 11.1:1, --teal-300 ≈ 8.0:1,
+//   --muted-on-navy on --navy-soft ≈ 7.1:1 (all AA+)
 // ─────────────────────────────────────────────
 
 :root {
@@ -13,13 +16,15 @@
   --navy-900: #0b2239;
   --navy-800: #12304d;
   --navy-700: #1c425f;
+  --navy-soft: #173a56;
+  --navy-soft-deep: #14344f;
   --paper: #faf7f1;
   --surface: #ffffff;
   --sand: #f1eadf;
   --ink: #142433;
   --ink-soft: #2c4256;
   --muted: #4a5d6e;
-  --muted-on-navy: #a9bcd4;
+  --muted-on-navy: #b8cadd;
   --teal-700: #0b6b6b;
   --teal-600: #0e7c7c;
   --teal-300: #5eead4;
