@@ -1,42 +1,20 @@
 <footer class="site-footer" aria-label="Site footer">
-  <section class="footer-connect" aria-labelledby="footer-connect-heading">
-    <svg class="footer-connect__motif" viewBox="0 0 320 420" aria-hidden="true" focusable="false">
-      <circle cx="160" cy="105" r="72" fill="none" stroke="currentColor" stroke-width="26"/>
-      <circle cx="160" cy="315" r="72" fill="none" stroke="currentColor" stroke-width="26"/>
-      <path d="M232 105 C 300 170, 20 250, 88 315" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"/>
-    </svg>
-    <div class="container footer-connect__wrap">
-      <div class="footer-connect__copy">
-        <h2 id="footer-connect-heading" class="footer-connect__title"><em>Stay</em> connected</h2>
-        <p>I write about backend development, cloud infrastructure and application security. Follow me on LinkedIn for new articles and project updates.</p>
-        <p>Thanks for reading.</p>
-      </div>
-      <a class="footer-connect__button" href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">Follow on LinkedIn <span aria-hidden="true">→</span><span class="sr-only"> (opens in a new tab)</span></a>
+  <svg class="footer-floats" viewBox="0 0 420 300" aria-hidden="true" focusable="false">
+    <circle cx="330" cy="58" r="34" fill="none" stroke="currentColor" stroke-width="10"/>
+    <circle cx="248" cy="128" r="16" fill="currentColor"/>
+    <path d="M300 230 A 62 62 0 0 1 392 168" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="392" cy="262" r="9" fill="currentColor"/>
+    <circle cx="196" cy="52" r="7" fill="currentColor"/>
+  </svg>
+  <div class="container footer-connect__wrap">
+    <div class="footer-connect__copy">
+      <h2 id="footer-connect-heading" class="footer-connect__title"><em>Let’s</em> get in touch</h2>
+      <p>I’m open to conversations about software engineering, backend development, cloud infrastructure and technical collaboration.</p>
+      <p>Thanks for reading.</p>
     </div>
-  </section>
-
-  <div class="container footer-wrap">
-    <div class="footer-main">
-      <div class="footer-identity">
-        <p class="footer-name">{{ site.title }}</p>
-        <p class="footer-role">Software Engineer · Backend &amp; Cloud Engineering · Sydney, Australia</p>
-      </div>
-
-      <nav class="footer-links" aria-label="Footer navigation">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/#work' | relative_url }}">Work</a>
-        <a href="{{ '/blog/' | relative_url }}">Writing</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
-        <a href="{{ '/contact/' | relative_url }}">Contact</a>
-      </nav>
-
-      <nav class="footer-social" aria-label="Social links">
-        <a href="{{ site.author.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:{{ site.author.email }}">Email</a>
-      </nav>
-    </div>
-
+    <a class="footer-connect__button" href="{{ site.author.linkedin }}" target="_blank" rel="noopener noreferrer">Follow on LinkedIn <span aria-hidden="true">→</span><span class="sr-only"> (opens in a new tab)</span></a>
+  </div>
+  <div class="container">
     <p class="footer-copy">© {{ 'now' | date: '%Y' }} {{ site.title }}. Built with Jekyll and GitHub Pages.</p>
   </div>
 </footer>
