@@ -180,7 +180,7 @@ a.tag:hover {
 .areas-grid,
 .credentials-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 1.25rem;
 }
 
@@ -602,7 +602,7 @@ a.tag:hover {
 
 .blog-layout {
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: 200px minmax(0, 1fr);
   gap: 2.5rem;
   align-items: start;
 }
@@ -806,6 +806,6 @@ a.tag:hover {
     justify-content: center;
   }
 
-  .blog-layout { grid-template-columns: 1fr; }
+  .blog-layout { grid-template-columns: minmax(0, 1fr); }
   .blog-sidebar { position: static; }
 }
