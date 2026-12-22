@@ -63,6 +63,13 @@ layout: default
 
     </footer>
 
+    {% comment %}
+      Related: shared category/tag first (site.posts is newest
+      first), then fill with the most recent other articles so
+      the grid shows up to 4 distinct posts — with few posts
+      published this still gives two side-by-side columns
+      instead of a single item repeated below as prev/next.
+    {% endcomment %}
     {% assign related = "" | split: "" %}
     {% for post in site.posts %}
       {% if post.url != page.url %}
@@ -76,6 +83,14 @@ layout: default
         {% if shared %}{% assign related = related | push: post %}{% endif %}
       {% endif %}
     {% endfor %}
+    {% for post in site.posts %}
+      {% if post.url != page.url and related.size < 4 %}
+        {% unless related contains post %}
+          {% assign related = related | push: post %}
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
+    {% assign related_urls = related | map: "url" %}
 
     {% if related.size > 0 %}
     <section class="related-articles" aria-labelledby="related-heading">
@@ -101,20 +116,34 @@ layout: default
     </section>
     {% endif %}
 
+    {% comment %}
+      Prev/next only when not already shown under Related,
+      so no article repeats on the same page.
+    {% endcomment %}
+    {% assign show_prev = false %}
+    {% assign show_next = false %}
+    {% if page.previous.url %}
+      {% unless related_urls contains page.previous.url %}{% assign show_prev = true %}{% endunless %}
+    {% endif %}
+    {% if page.next.url %}
+      {% unless related_urls contains page.next.url %}{% assign show_next = true %}{% endunless %}
+    {% endif %}
+    {% if show_prev or show_next %}
     <nav class="post-nav" aria-label="Post navigation">
-      {% if page.previous.url %}
+      {% if show_prev %}
       <a href="{{ page.previous.url | relative_url }}" rel="prev">
         <span class="post-nav__label">← Previous article</span>
         <span class="post-nav__title">{{ page.previous.title }}</span>
       </a>
       {% else %}<span></span>{% endif %}
-      {% if page.next.url %}
+      {% if show_next %}
       <a class="post-nav__next" href="{{ page.next.url | relative_url }}" rel="next">
         <span class="post-nav__label">Next article →</span>
         <span class="post-nav__title">{{ page.next.title }}</span>
       </a>
       {% endif %}
     </nav>
+    {% endif %}
   </div>
 </article>
 
