@@ -1,0 +1,46 @@
+# Professional experience — Prabidhi Labs first and most prominent by design.
+- organisation: "Prabidhi Labs"
+  role: "Software Engineer"
+  location: "Kathmandu, Nepal"
+  period: "Seven years"
+  label: "Production engineering foundation"
+  prominence: "primary"
+  summary: "Backend development, infrastructure management, and security operations across a large and varied portfolio of production web systems. This is where I learned how systems fail at scale, what a bad deployment costs, and how security issues compound when they are treated as someone else's problem."
+  highlights:
+    - "Built and maintained production web systems end to end"
+    - "Managed infrastructure and security operations for live client environments"
+    - "Developed production-reliability instincts: diagnose the system, not the symptom"
+  stack: ["PHP", "JavaScript", "WordPress", "Linux", "MySQL"]
+
+- organisation: "Zeal Digital"
+  role: "Website Project Manager & Developer"
+  location: "Parramatta, Australia"
+  period: "Aug 2026 – Present"
+  label: "Current role · Delivery + development"
+  prominence: "standard"
+  summary: "Delivering website and e-commerce projects from requirements through to deployment, coordinating clients, design, development, and SEO teams — while staying hands-on: custom WordPress functionality including a published API integration plugin, custom PHP and JavaScript solutions, and Shopify theme work."
+  highlights:
+    - "Published WordPress plugin mapping external API data through shortcodes"
+    - "Custom PHP and JavaScript development alongside project delivery"
+    - "QA and launch ownership across client projects"
+  stack: ["WordPress", "PHP", "JavaScript", "Shopify"]
+
+- organisation: "Australian Refugee Volunteers Inc."
+  role: "Volunteer Web Developer"
+  location: "Sydney, Australia"
+  period: "Volunteer"
+  label: "Production platform contribution"
+  prominence: "standard"
+  summary: "Contributed to a production platform built with Next.js, PostgreSQL, and a headless CMS, delivering real services to refugees and volunteers across Australia — collaborative, open-source-style development with real users depending on the output."
+  highlights: []
+  stack: ["Next.js", "PostgreSQL", "Headless CMS"]
+
+- organisation: "Warrimoo Kitchens"
+  role: "ICT Security and Systems Support"
+  location: "Sydney, Australia"
+  period: ""
+  label: "ICT security & systems"
+  prominence: "brief"
+  summary: "Hands-on ICT security and systems support in an Australian business context: device management, access control, network security, and the systems support that keeps a business running without interruption."
+  highlights: []
+  stack: []

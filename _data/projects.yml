@@ -1,0 +1,47 @@
+# Selected Work — ordered. Copy is sourced from the About page, homepage and
+# articles. `image` is only set when a real asset exists in the repo
+# (diagram/screenshot); rows without one render text-led. `links` only point
+# to destinations that already exist.
+- slug: wordpress-api-plugin
+  number: "01"
+  context: "Published product · WordPress"
+  title: "WordPress API Integration Plugin"
+  summary: "A published WordPress plugin that retrieves external API data and maps it into page content through shortcodes, so the same integration works across themes and page builders."
+  contribution: "My contribution: designed and built the custom WordPress functionality — API retrieval, data mapping, and the shortcode interface — as part of my development work at Zeal Digital."
+  stack: ["WordPress", "PHP", "API integration", "Shortcodes"]
+  status: "Published"
+  links: []
+
+- slug: connect-education
+  number: "02"
+  context: "Education platform · Microservices"
+  title: "Connect Education Microservices Platform"
+  summary: "An education platform built as FastAPI microservices with PostgreSQL, containerised with Docker and delivered to AWS with CI/CD pipelines."
+  contribution: "My contribution: building the backend platform — service design, PostgreSQL schemas, containerisation, and the AWS deployment pipeline."
+  stack: ["FastAPI", "Python", "PostgreSQL", "Docker", "AWS", "GitHub Actions"]
+  status: "Active"
+  links: []
+
+- slug: hybrid-honeypot
+  number: "03"
+  context: "Cybersecurity research · Threat detection"
+  title: "Hybrid Honeypot System"
+  summary: "A multi-sensor honeypot combining SSH and web traps with Snort IDS, machine-learning anomaly detection, and a FastAPI dashboard for analysing attacker behaviour."
+  contribution: "My contribution: graduate research project — designed and built the system end to end, from sensor deployment and log normalisation to the ML classification pipeline and dashboard."
+  stack: ["Python", "FastAPI", "Snort IDS", "Cowrie", "Scikit-learn", "PostgreSQL"]
+  status: "Completed"
+  links:
+    - label: "Read the article"
+      url: "/blog/building-hybrid-honeypot-system/"
+
+- slug: professional-delivery
+  number: "04"
+  context: "Client delivery · Web & e-commerce"
+  title: "Selected Professional Web & E-commerce Delivery"
+  summary: "Website and e-commerce projects delivered end to end — requirements, technical specification, development, QA, and launch — across WordPress and Shopify, alongside years of operating production web systems."
+  contribution: "My contribution: at Zeal Digital I coordinate delivery with design, development, and SEO teams while building custom PHP and JavaScript functionality myself; at Prabidhi Labs I developed and operated production web systems directly."
+  stack: ["WordPress", "Shopify", "PHP", "JavaScript", "Next.js"]
+  status: "Ongoing"
+  links:
+    - label: "More in my background"
+      url: "/about/"

@@ -1,0 +1,18 @@
+<section id="expertise" class="expertise-section" aria-labelledby="expertise-heading">
+  <div class="container">
+    <p class="section-eyebrow"><span class="section-number">03</span> Technical Expertise</p>
+    <h2 id="expertise-heading" class="section-heading">Where I go deep.</h2>
+
+    <div class="expertise-grid">
+      {% for group in site.data.expertise %}
+      <article class="expertise-group" aria-labelledby="expertise-{{ group.category | slugify }}">
+        <h3 id="expertise-{{ group.category | slugify }}" class="expertise-group__title">{{ group.category }}</h3>
+        <p class="expertise-group__description">{{ group.description }}</p>
+        <ul class="tag-list" role="list" aria-label="{{ group.category }} technologies">
+          {% for item in group.items %}<li class="tag" role="listitem">{{ item }}</li>{% endfor %}
+        </ul>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
