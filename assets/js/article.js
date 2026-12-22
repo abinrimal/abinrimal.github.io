@@ -19,7 +19,9 @@
   // Table of contents (only rendered for longer articles / toc: true)
   var tocList = document.getElementById("article-toc-list");
   if (tocList && headings.length > 1) {
-    headings.forEach(function (h) {
+    // Links are server-rendered in the layout; only build them
+    // client-side as a fallback if the list arrived empty.
+    if (!tocList.children.length) headings.forEach(function (h) {
       var li = document.createElement("li");
       if (h.tagName === "H3") li.className = "toc-level-3";
       var link = document.createElement("a");
@@ -42,16 +44,6 @@
         });
       }, { rootMargin: "-20% 0px -70% 0px" });
       headings.forEach(function (h) { observer.observe(h); });
-    }
-
-    // Mobile collapsible TOC
-    var toggle = document.getElementById("article-toc-toggle");
-    var toc = document.getElementById("article-toc");
-    if (toggle && toc) {
-      toggle.addEventListener("click", function () {
-        var open = toc.classList.toggle("is-open");
-        toggle.setAttribute("aria-expanded", open ? "true" : "false");
-      });
     }
   }
 

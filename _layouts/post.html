@@ -42,10 +42,21 @@ layout: default
   <div class="container">
     <div class="article-layout{% if show_toc %} article-layout--with-toc{% endif %}">
       {% if show_toc %}
-      <nav class="article-toc" id="article-toc" aria-label="Table of contents">
-        <button class="article-toc__toggle" id="article-toc-toggle" type="button" aria-expanded="false" aria-controls="article-toc-list">On this page</button>
-        <p class="article-toc__label" aria-hidden="true">On this page</p>
-        <ul class="article-toc__list" id="article-toc-list"></ul>
+      <nav class="article-toc" id="article-toc" aria-labelledby="article-toc-heading">
+        <h2 class="article-toc__label" id="article-toc-heading">Table of contents</h2>
+        <ul class="article-toc__list" id="article-toc-list">
+          {% assign toc_parts = content | split: '<h' %}
+          {% for part in toc_parts offset: 1 %}
+            {% assign toc_level = part | slice: 0 %}
+            {% if toc_level == '2' or toc_level == '3' %}
+              {% if part contains 'id="' %}
+                {% assign toc_id = part | split: 'id="' | last | split: '"' | first %}
+                {% assign toc_text = part | split: '</h' | first | split: '>' | last | strip_html | strip %}
+                <li{% if toc_level == '3' %} class="toc-level-3"{% endif %}><a href="#{{ toc_id }}">{{ toc_text }}</a></li>
+              {% endif %}
+            {% endif %}
+          {% endfor %}
+        </ul>
       </nav>
       {% endif %}
 
