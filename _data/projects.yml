@@ -10,6 +10,9 @@
   contribution: "My contribution: designed and built the custom WordPress functionality — API retrieval, data mapping, and the shortcode interface — as part of my development work at Zeal Digital."
   stack: ["WordPress", "PHP", "API integration", "Shortcodes"]
   status: "Published"
+  image: "/assets/images/work/wordpress-api-plugin/architecture.svg"
+  image_alt: "Diagram showing external API data flowing through the plugin mapping layer into shortcode output on a WordPress page"
+  image_caption: "Integration flow: external API → mapping layer → shortcode output."
   links: []
 
 - slug: connect-education
@@ -20,6 +23,9 @@
   contribution: "My contribution: building the backend platform — service design, PostgreSQL schemas, containerisation, and the AWS deployment pipeline."
   stack: ["FastAPI", "Python", "PostgreSQL", "Docker", "AWS", "GitHub Actions"]
   status: "Active"
+  image: "/assets/images/work/connect-education/architecture.svg"
+  image_alt: "Diagram showing web frontends calling FastAPI microservices backed by PostgreSQL, deployed with Docker to AWS"
+  image_caption: "Platform shape: frontends → FastAPI services → PostgreSQL, delivered via Docker and AWS."
   links: []
 
 - slug: hybrid-honeypot
@@ -30,6 +36,9 @@
   contribution: "My contribution: graduate research project — designed and built the system end to end, from sensor deployment and log normalisation to the ML classification pipeline and dashboard."
   stack: ["Python", "FastAPI", "Snort IDS", "Cowrie", "Scikit-learn", "PostgreSQL"]
   status: "Completed"
+  image: "/assets/images/work/hybrid-honeypot/architecture.svg"
+  image_alt: "Diagram showing Cowrie, Glastopf and Snort sensors feeding log ingestion, ML anomaly detection, and a FastAPI dashboard"
+  image_caption: "Sensor flow: traps and IDS → ingestion and normalisation → ML classification → dashboard."
   links:
     - label: "Read the article"
       url: "/blog/building-hybrid-honeypot-system/"
@@ -42,6 +51,9 @@
   contribution: "My contribution: at Zeal Digital I coordinate delivery with design, development, and SEO teams while building custom PHP and JavaScript functionality myself; at Prabidhi Labs I developed and operated production web systems directly."
   stack: ["WordPress", "Shopify", "PHP", "JavaScript", "Next.js"]
   status: "Ongoing"
+  image: "/assets/images/work/professional-delivery/workflow.svg"
+  image_alt: "Diagram showing the delivery workflow from requirements through specification, development, and QA to launch"
+  image_caption: "Delivery workflow: requirements → specification → development → QA → launch."
   links:
     - label: "More in my background"
       url: "/about/"
