@@ -1,0 +1,61 @@
+---
+layout: default
+---
+<article class="case-study" aria-labelledby="case-study-title">
+  <header class="case-study__header">
+    <div class="container">
+      {% if page.eyebrow %}<p class="case-study__eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1 id="case-study-title" class="case-study__title">{{ page.title }}</h1>
+      {% if page.standfirst %}<p class="case-study__standfirst">{{ page.standfirst }}</p>{% endif %}
+      <div class="case-study__actions">
+        {% if page.primary_url %}
+        <a class="btn btn-primary" href="{{ page.primary_url }}" target="_blank" rel="noopener noreferrer">{{ page.primary_label }} <span class="sr-only">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+        {% endif %}
+        {% if page.article_url %}
+        <a class="btn btn-ghost" href="{{ page.article_url | relative_url }}">{{ page.article_label | default: "Read the engineering article" }} <span aria-hidden="true">→</span></a>
+        {% endif %}
+      </div>
+      {% if page.cover_image %}
+      <div class="article-cover--hero">
+        {% include article-cover.html post=page eager=true %}
+      </div>
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="container">
+    {% if page.glance %}
+    <section class="case-study__glance" aria-labelledby="glance-heading">
+      <h2 id="glance-heading" class="case-study__glance-title">At a glance</h2>
+      <dl class="case-study__glance-list">
+        {% for item in page.glance %}
+        <div class="case-study__glance-item">
+          <dt>{{ item.label }}</dt>
+          <dd>{{ item.value }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+    </section>
+    {% endif %}
+
+    <div class="article-body case-study__body">
+      {{ content }}
+    </div>
+
+    {% if page.stack %}
+    <section class="case-study__stack" aria-labelledby="stack-heading">
+      <h2 id="stack-heading">Stack</h2>
+      <ul class="tag-list" role="list" aria-label="Technologies used in {{ page.title }}">
+        {% for tech in page.stack %}<li class="tag" role="listitem">{{ tech }}</li>{% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <nav class="case-study__footer-nav" aria-label="Case study navigation">
+      <a href="{{ '/#work' | relative_url }}"><span aria-hidden="true">←</span> Back to selected projects</a>
+      {% if page.article_url %}
+      <a href="{{ page.article_url | relative_url }}">Read the engineering article <span aria-hidden="true">→</span></a>
+      {% endif %}
+    </nav>
+  </div>
+</article>
