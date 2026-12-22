@@ -6,7 +6,7 @@
 
     <div class="work-list">
       {% for project in site.data.projects %}
-      <article class="work-row{% if forloop.index == 2 or forloop.index == 4 %} work-row--reverse{% endif %}" aria-labelledby="work-{{ project.slug }}">
+      <article class="work-row{% if forloop.index == 2 %} work-row--reverse{% endif %}" aria-labelledby="work-{{ project.slug }}">
         <div class="work-row__media">
           {% if project.image %}
           <figure class="media-frame">
@@ -25,7 +25,6 @@
           <p class="work-row__context"><span class="work-row__number">{{ project.number }}</span> {{ project.context }}</p>
           <h3 id="work-{{ project.slug }}" class="work-row__title">{{ project.title }}</h3>
           <p class="work-row__summary">{{ project.summary }}</p>
-          <p class="work-row__contribution">{{ project.contribution }}</p>
           <ul class="tag-list" role="list" aria-label="Technologies used in {{ project.title }}">
             {% for tech in project.stack %}<li class="tag" role="listitem">{{ tech }}</li>{% endfor %}
           </ul>
