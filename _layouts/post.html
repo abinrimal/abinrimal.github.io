@@ -44,6 +44,8 @@ layout: default
       {% if show_toc %}
       <nav class="article-toc" id="article-toc" aria-labelledby="article-toc-heading">
         <h2 class="article-toc__label" id="article-toc-heading">Table of contents</h2>
+        <button type="button" class="article-toc__toggle" id="article-toc-toggle" aria-expanded="false" aria-controls="article-toc-list"><span class="article-toc__toggle-icon" aria-hidden="true">&#9654;</span><span class="article-toc__toggle-text">Click to expand!</span></button>
+        <noscript><style>@media (max-width: 980px) { .article-toc__toggle { display: none !important; } .article-toc__list { display: block !important; } }</style></noscript>
         <ul class="article-toc__list" id="article-toc-list">
           {% assign toc_parts = content | split: '<h' %}
           {% for part in toc_parts offset: 1 %}

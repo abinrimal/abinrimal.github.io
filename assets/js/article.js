@@ -17,6 +17,21 @@
   });
 
   // Table of contents (only rendered for longer articles / toc: true)
+  // Mobile: list starts collapsed behind the "Click to expand!" toggle
+  // (toggle is hidden on desktop, where the sticky rail is always visible).
+  var tocNav = document.getElementById("article-toc");
+  var tocToggle = document.getElementById("article-toc-toggle");
+  if (tocNav && tocToggle) {
+    tocToggle.addEventListener("click", function () {
+      var expanded = tocNav.classList.toggle("is-expanded");
+      tocToggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+      var icon = tocToggle.querySelector(".article-toc__toggle-icon");
+      var text = tocToggle.querySelector(".article-toc__toggle-text");
+      if (icon) icon.textContent = expanded ? "\u25BC" : "\u25B6";
+      if (text) text.textContent = expanded ? "Click to collapse!" : "Click to expand!";
+    });
+  }
+
   var tocList = document.getElementById("article-toc-list");
   if (tocList && headings.length > 1) {
     // Links are server-rendered in the layout; only build them
