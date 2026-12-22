@@ -1,0 +1,70 @@
+# Professional experience — reverse chronological. Overlapping roles
+# (Zeal Digital and Australian Refugee Volunteers) are concurrent, not
+# sequential. The two Prabidhi Labs roles are kept together; their detail
+# carries the weight of that period rather than their position in the list.
+- organisation: "Zeal Digital"
+  role: "Website Project Manager & Developer"
+  location: "Parramatta, Australia"
+  period: "August 2026 – Present"
+  label: "Current role"
+  prominence: "standard"
+  summary: "Delivering website and e-commerce projects from requirements through to deployment, coordinating clients, design, development, and SEO teams — while staying hands-on: custom WordPress functionality including the published CourseStream API integration plugin, custom PHP and JavaScript solutions, and Shopify theme work."
+  highlights:
+    - "Published CourseStream, a WordPress plugin mapping external API data through shortcodes"
+    - "Custom PHP and JavaScript development alongside project delivery"
+    - "QA and launch ownership across client projects"
+  stack: ["WordPress", "PHP", "JavaScript", "Shopify"]
+
+- organisation: "Australian Refugee Volunteers Inc."
+  role: "Volunteer Web Developer"
+  location: "Sydney, Australia"
+  period: "June 2026 – Present"
+  label: "Volunteer role"
+  prominence: "standard"
+  summary: "Contributing to a production platform built with Next.js, PostgreSQL, and a headless CMS, delivering real services to refugees and volunteers across Australia — collaborative, open-source-style development with real users depending on the output."
+  highlights: []
+  stack: ["Next.js", "PostgreSQL", "Headless CMS"]
+
+- organisation: "Warrimoo Kitchens"
+  role: "ICT Security and Systems Support"
+  location: "Sydney, Australia"
+  period: ""
+  label: "ICT security & systems"
+  prominence: "brief"
+  summary: "Hands-on ICT security and systems support in an Australian business context: device management, access control, network security, and the systems support that keeps a business running without interruption."
+  highlights: []
+  stack: []
+
+- organisation: "Freelance"
+  role: "Web Developer"
+  location: ""
+  period: "June 2024 – July 2026"
+  label: "Freelance"
+  prominence: "brief"
+  summary: "Independent web development work."
+  highlights: []
+  stack: []
+
+- organisation: "Prabidhi Labs"
+  role: "Software Developer"
+  location: "Kathmandu, Nepal"
+  period: "January 2020 – May 2024"
+  label: "Production engineering"
+  prominence: "primary"
+  summary: "Backend development, integrations, infrastructure management, and security operations across a large and varied portfolio of production web systems. The work meant building and maintaining systems end to end, then operating them in production: deployments, live incidents, security issues, and the reliability work that keeps client environments running."
+  highlights:
+    - "Built and maintained production web systems end to end, from backend functionality to launch"
+    - "Developed integrations and custom functionality across a varied portfolio of live sites"
+    - "Managed infrastructure and security operations for live client environments"
+    - "Diagnosed production failures and security incidents in running systems, not just in code"
+  stack: ["PHP", "JavaScript", "WordPress", "Linux", "MySQL"]
+
+- organisation: "Prabidhi Labs"
+  role: "Junior Developer"
+  location: "Kathmandu, Nepal"
+  period: "March 2017 – December 2019"
+  label: "Early career"
+  prominence: "standard"
+  summary: "Started at Prabidhi Labs building and maintaining production web systems — backend development and site functionality under senior engineers, and early exposure to how live systems behave under real client load."
+  highlights: []
+  stack: ["PHP", "JavaScript", "WordPress", "MySQL"]

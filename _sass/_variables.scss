@@ -1,10 +1,64 @@
+// ─────────────────────────────────────────────
+// DESIGN TOKENS — Stage 1 design system
+// Refined editorial: deep navy, warm off-white,
+// restrained teal accent. Teal text variants are
+// chosen to pass WCAG AA on their backgrounds:
+//   --teal-700 on --paper  ≈ 6.0:1
+//   --teal-300 on --navy-900 ≈ 9.5:1
+// ─────────────────────────────────────────────
+
 :root {
-  --color-base: #1C2B3A;
-  --color-accent: #1FBFBF;
-  --color-surface: #F6F8FB;
-  --color-tertiary: #D4813A;
-  --color-text: #10202e;
-  --font-heading: 'Syne', sans-serif;
-  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  // Colour
+  --navy-950: #081826;
+  --navy-900: #0b2239;
+  --navy-800: #12304d;
+  --navy-700: #1c425f;
+  --paper: #faf7f1;
+  --surface: #ffffff;
+  --sand: #f1eadf;
+  --ink: #142433;
+  --ink-soft: #2c4256;
+  --muted: #4a5d6e;
+  --muted-on-navy: #a9bcd4;
+  --teal-700: #0b6b6b;
+  --teal-600: #0e7c7c;
+  --teal-300: #5eead4;
+  --teal-400: #2dd4bf;
+  --border: #dde3e8;
+  --border-strong: #c3ced8;
+  --border-on-navy: rgba(250, 247, 241, 0.16);
+
+  // Legacy aliases (existing templates/components)
+  --color-base: var(--navy-900);
+  --color-accent: var(--teal-700);
+  --color-accent-dark: #085454;
+  --color-surface: var(--paper);
+  --color-tertiary: #9a5b21;
+  --color-text: var(--ink);
+
+  // Typography
+  --font-heading: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: clamp(1.6rem, 3vw, 2.1rem);
+  --text-hero: clamp(2.4rem, 5.5vw, 3.9rem);
+
+  // Spacing & shape
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: 6rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --container: 1120px;
+  --measure: 72ch;
 }

@@ -1,0 +1,47 @@
+<section id="work" class="work-section" aria-labelledby="work-heading">
+  <span id="featured-projects" class="anchor-alias" aria-hidden="true"></span>
+  <div class="container">
+    <p class="section-eyebrow"><span class="section-number">01</span> Selected Work</p>
+    <h2 id="work-heading" class="section-heading">Selected projects</h2>
+
+    <div class="work-list">
+      {% for project in site.data.projects %}
+      <article class="work-row{% if forloop.index == 2 or forloop.index == 4 %} work-row--reverse{% endif %}" aria-labelledby="work-{{ project.slug }}">
+        <div class="work-row__media">
+          {% if project.image %}
+          <figure class="media-frame">
+            <img src="{{ project.image | relative_url }}" alt="{{ project.image_alt }}" width="960" height="600" loading="lazy" decoding="async">
+            {% if project.image_caption %}<figcaption>{{ project.image_caption }}</figcaption>{% endif %}
+          </figure>
+          {% else %}
+          <div class="media-frame media-frame--text" aria-hidden="true">
+            <span class="media-frame__number">{{ project.number }}</span>
+            <span class="media-frame__context">{{ project.context }}</span>
+          </div>
+          {% endif %}
+        </div>
+
+        <div class="work-row__body">
+          <p class="work-row__context"><span class="work-row__number">{{ project.number }}</span> {{ project.context }}</p>
+          <h3 id="work-{{ project.slug }}" class="work-row__title">{{ project.title }}</h3>
+          <p class="work-row__summary">{{ project.summary }}</p>
+          <p class="work-row__contribution">{{ project.contribution }}</p>
+          <ul class="tag-list" role="list" aria-label="Technologies used in {{ project.title }}">
+            {% for tech in project.stack %}<li class="tag" role="listitem">{{ tech }}</li>{% endfor %}
+          </ul>
+          <div class="work-row__footer">
+            <span class="project-status">{{ project.status }}</span>
+            {% for link in project.links %}
+            {% if link.external %}
+            <a class="work-row__link" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }} <span class="sr-only">(opens in a new tab)</span><span aria-hidden="true">↗</span></a>
+            {% else %}
+            <a class="work-row__link" href="{{ link.url | relative_url }}">{{ link.label }} <span aria-hidden="true">→</span></a>
+            {% endif %}
+            {% endfor %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

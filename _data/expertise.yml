@@ -1,0 +1,17 @@
+# Technical skills — grouped by engineering capability, as listed on
+# Abin's resume. No expertise levels or certifications are claimed.
+- category: "Backend engineering"
+  description: "Server-side services and APIs, mainly in Python and PHP."
+  items: ["Python", "FastAPI", "Django", "PHP", "Laravel", "REST APIs"]
+- category: "Frontend development"
+  description: "Web interfaces for the applications and platforms I build."
+  items: ["JavaScript", "React", "Next.js", "HTML", "CSS"]
+- category: "Databases and integration"
+  description: "Data modelling, storage, and connecting systems through APIs."
+  items: ["PostgreSQL", "MySQL", "Redis", "REST", "SOAP/WSDL"]
+- category: "Cloud and DevOps"
+  description: "Cloud infrastructure, containers, and automated delivery."
+  items: ["AWS", "Azure", "Docker", "Terraform", "GitHub Actions", "Linux"]
+- category: "Application security"
+  description: "Secure development practice, informed by cybersecurity research."
+  items: ["OWASP", "Secure development practices", "Cybersecurity research"]

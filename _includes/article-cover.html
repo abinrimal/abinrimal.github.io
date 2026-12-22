@@ -1,0 +1,6 @@
+{% assign cover_post = include.post %}
+{% if cover_post.cover_image %}
+<figure class="article-cover">
+  <img src="{{ cover_post.cover_image | relative_url }}" alt="{{ cover_post.cover_alt | default: cover_post.title }}" width="1200" height="675" {% if include.eager %}loading="eager"{% else %}loading="lazy"{% endif %} decoding="async">
+</figure>
+{% endif %}

@@ -1,0 +1,36 @@
+<section id="experience" class="experience-section" aria-labelledby="experience-heading">
+  <div class="container">
+    <p class="section-eyebrow"><span class="section-number">02</span> Professional Experience</p>
+    <h2 id="experience-heading" class="section-heading">Experience</h2>
+
+    <ol class="experience-list">
+      {% for job in site.data.experience %}
+      <li class="experience-item experience-item--{{ job.prominence }}">
+        <div class="experience-item__meta">
+          <p class="experience-item__label">{{ job.label }}</p>
+          {% if job.period != "" %}<p class="experience-item__period">{{ job.period }}</p>{% endif %}
+          {% if job.location != "" %}<p class="experience-item__location">{{ job.location }}</p>{% endif %}
+        </div>
+        <div class="experience-item__body">
+          <h3 class="experience-item__title">{{ job.organisation }} <span class="experience-item__role">— {{ job.role }}</span></h3>
+          <p>{{ job.summary }}</p>
+          {% if job.highlights.size > 0 %}
+          <ul class="experience-item__highlights">
+            {% for point in job.highlights %}<li>{{ point }}</li>{% endfor %}
+          </ul>
+          {% endif %}
+          {% if job.stack.size > 0 %}
+          <ul class="tag-list" role="list" aria-label="Technologies at {{ job.organisation }}">
+            {% for tech in job.stack %}<li class="tag" role="listitem">{{ tech }}</li>{% endfor %}
+          </ul>
+          {% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+
+    <p class="credentials-line">
+      Education &amp; assessment: Master of Information Technology (Cybersecurity specialisation), CIHE Australia, 2026 · ACS Skills Assessment verified.
+    </p>
+  </div>
+</section>

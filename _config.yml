@@ -1,14 +1,17 @@
 title: Abin Rimal
-tagline: "Cybersecurity Researcher · Software Engineer · Sydney, AU"
-description: "Writing about cybersecurity, software engineering, DevOps, and the Australian tech market."
+tagline: "Software Engineer · Backend & Cloud Engineering · Sydney, Australia"
+description: "Abin Rimal is a software engineer in Sydney, Australia, building backend systems, APIs, web applications, and cloud infrastructure."
 author:
   name: Abin Rimal
   email: abinrimal7@gmail.com
   linkedin: https://www.linkedin.com/in/abinrimal
   github: https://github.com/abinrimal
 
-recaptcha_site_key: "6LdAgyYtAAAAAOBPb-h2H1luDJj35gD-1MJ-HH_7"
-disqus_shortname: "abinrimal"
+# Default social sharing image (SVG; replace with a PNG export if a
+# platform does not render SVG Open Graph images).
+image: /assets/og-image.svg
+logo: /assets/favicon.svg
+
 
 url: "https://abinrimal.github.io"
 baseurl: ""

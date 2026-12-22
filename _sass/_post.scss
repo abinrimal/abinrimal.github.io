@@ -1,12 +1,112 @@
-.prose pre, .prose .highlight pre {
-  background: var(--color-base);
-  color: #d7e1ea;
-  padding: 1rem;
-  overflow-x: auto;
+// ─────────────────────────────────────────────
+// ARTICLE / PROSE — warm off-white reading surface,
+// serif body, navy code blocks. (Full blog redesign
+// is a later stage; this sets the reading baseline.)
+// ─────────────────────────────────────────────
+
+.prose {
+  max-width: var(--measure);
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--ink);
 }
+
+.prose > h1 {
+  font-size: clamp(2rem, 4.5vw, 2.9rem);
+  font-weight: 800;
+  margin: 0 0 var(--space-2);
+}
+
+.prose h2 {
+  font-size: 1.55rem;
+  font-weight: 750;
+  margin: 2.4rem 0 0.8rem;
+}
+
+.prose h3 {
+  font-size: 1.22rem;
+  font-weight: 700;
+  margin: 1.9rem 0 0.6rem;
+}
+
+.prose p { margin: 0 0 1.15rem; }
+
+.prose ul,
+.prose ol {
+  margin: 0 0 1.15rem;
+  padding-left: 1.4rem;
+}
+
+.prose li { margin-bottom: 0.4rem; }
+
+.prose blockquote {
+  margin: 1.6rem 0;
+  padding: 0.2rem 0 0.2rem 1.2rem;
+  border-left: 3px solid var(--teal-600);
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+}
+
+.prose time { color: var(--muted); }
+
+.prose code {
+  font-size: 0.88em;
+  background: rgba(11, 34, 57, 0.07);
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+  padding: 0.1em 0.35em;
+}
+
+.prose pre,
+.prose .highlight pre {
+  background: var(--navy-900);
+  color: #d7e3ef;
+  padding: 1.1rem 1.25rem;
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+  line-height: 1.6;
+  font-size: 0.9rem;
+  margin: 1.4rem 0;
+}
+
+.prose pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+}
+
+// Rouge token accents readable on navy.
 .prose .highlight .s,
 .prose .highlight .s1,
-.prose .highlight .s2 {
-  color: var(--color-accent);
+.prose .highlight .s2 { color: var(--teal-300); }
+
+.prose .highlight .k,
+.prose .highlight .kd,
+.prose .highlight .kn { color: #93c5fd; }
+
+.prose .highlight .c,
+.prose .highlight .c1,
+.prose .highlight .cm { color: #8fa3bf; font-style: italic; }
+
+.prose .highlight .nf,
+.prose .highlight .nc { color: #fcd9a8; }
+
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.4rem 0;
+  font-size: 0.95rem;
 }
-.prose time { color: var(--color-tertiary); }
+
+.prose th,
+.prose td {
+  border: 1px solid var(--border);
+  padding: 0.55rem 0.75rem;
+  text-align: left;
+}
+
+.prose th { background: var(--sand); }
+

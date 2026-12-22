@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Abin Rimal — Software Engineer, Backend and Cloud Engineering, Sydney, Australia">
+  <rect width="1200" height="630" fill="#0b2239"/>
+  <rect x="96" y="96" width="72" height="6" fill="#2dd4bf"/>
+  <text x="96" y="220" font-family="Inter, Arial, sans-serif" font-size="92" font-weight="800" fill="#faf7f1">Abin Rimal</text>
+  <text x="96" y="300" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="600" fill="#d7e3ef">Software Engineer</text>
+  <text x="96" y="362" font-family="Inter, Arial, sans-serif" font-size="44" fill="#d7e3ef">Backend &amp; Cloud Engineering</text>
+  <text x="96" y="500" font-family="JetBrains Mono, monospace" font-size="30" letter-spacing="4" fill="#8fa3bf">SYDNEY, AUSTRALIA</text>
+</svg>

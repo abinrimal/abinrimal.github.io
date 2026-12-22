@@ -1,10 +1,11 @@
 ---
 layout: page
 title: Contact
+description: "Get in touch with Abin Rimal, a software engineer in Sydney, Australia, working in backend and cloud engineering."
 permalink: /contact/
 ---
 
-Use the form below to get in touch.
+I'm open to conversations about software engineering, backend development, cloud infrastructure and technical collaboration. Send me a message and I'll get back to you.
 
 
 <form class="contact-form" action="https://formsubmit.co/abinrimal7@gmail.com" method="POST">
@@ -24,7 +25,5 @@ Use the form below to get in touch.
   <label for="contact-message">Message</label>
   <textarea id="contact-message" name="message" rows="7" required></textarea>
 
-  <button class="button" type="submit">Send Message</button>
+  <button class="button" type="submit">Send message</button>
 </form>
-
-

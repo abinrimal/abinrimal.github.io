@@ -1,0 +1,44 @@
+<section id="writing" class="writing-section" aria-labelledby="writing-heading">
+  <div class="container">
+    <p class="section-eyebrow"><span class="section-number">04</span> Technical Writing</p>
+    <h2 id="writing-heading" class="section-heading">Technical writing</h2>
+    <p class="section-standfirst">Articles on software engineering, backend development and security.</p>
+
+    {% assign featured = site.posts | where: "featured", true | first %}
+    {% unless featured %}{% assign featured = site.posts | first %}{% endunless %}
+
+    {% if featured %}
+    <article class="featured-article{% unless featured.cover_image %} featured-article--no-cover{% endunless %}" aria-labelledby="featured-article-title">
+      {% if featured.cover_image %}
+      <div class="featured-article__media">
+        {% include article-cover.html post=featured %}
+      </div>
+      {% endif %}
+      <div class="featured-article__body">
+        <p class="featured-article__label">Featured article{% if featured.categories.size > 0 %} · {{ featured.categories | first }}{% endif %}</p>
+        <h3 id="featured-article-title" class="featured-article__title">
+          <a href="{{ featured.url | relative_url }}">{{ featured.title }}</a>
+        </h3>
+        <p class="featured-article__excerpt">{{ featured.description | default: featured.excerpt | strip_html | truncatewords: 40 }}</p>
+        <p class="article-meta">
+          <time datetime="{{ featured.date | date: '%Y-%m-%d' }}">{{ featured.date | date: "%d %b %Y" }}</time>
+          <span aria-hidden="true">·</span> {% include reading-time.html content=featured.content %}
+        </p>
+        <a class="work-row__link" href="{{ featured.url | relative_url }}">Read the article <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+    {% endif %}
+
+    <div class="post-grid">
+      {% for post in site.posts %}
+        {% if post.url != featured.url %}
+          {% include post-card.html post=post %}
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <div class="writing-footer">
+      <a class="btn btn-ghost" href="{{ '/blog/' | relative_url }}">All articles →</a>
+    </div>
+  </div>
+</section>
