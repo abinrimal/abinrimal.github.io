@@ -144,7 +144,7 @@
 // Expertise
 .expertise-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 1.25rem;
   margin-top: 2.5rem;
 }
@@ -195,12 +195,12 @@
 .js .reveal.is-visible { opacity: 1; transform: none; }
 
 @media (max-width: 860px) {
-  .work-row, .featured-article { grid-template-columns: 1fr; gap: 1.5rem; }
+  .work-row, .featured-article { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   .work-row--reverse .work-row__media { order: 0; }
   .work-row--reverse .work-row__body { order: 1; }
-  .experience-item { grid-template-columns: 1fr; gap: 0.6rem; }
+  .experience-item { grid-template-columns: minmax(0, 1fr); gap: 0.6rem; }
   .experience-item--primary { padding: 1.4rem; }
-  .proof-strip { grid-template-columns: 1fr; gap: 1rem; }
+  .proof-strip { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

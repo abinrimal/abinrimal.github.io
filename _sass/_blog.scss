@@ -105,7 +105,8 @@
 .article-toc .toc-level-3 a { padding-left: 1.8rem; font-size: var(--text-xs); }
 .article-toc__toggle { display: none; }
 
-.article-body { font-size: 1.08rem; line-height: 1.8; max-width: 72ch; margin: 0 auto; }
+.article-layout > * { min-width: 0; }
+.article-body { font-size: 1.08rem; line-height: 1.8; width: 100%; max-width: 72ch; margin: 0 auto; min-width: 0; }
 .article-layout--with-toc .article-body { margin: 0; }
 .article-body h2 {
   font-family: var(--font-serif);
@@ -157,9 +158,9 @@
   margin-bottom: 0.4rem;
 }
 .article-body figure { margin: 2rem 0; }
-.article-body figure img { border-radius: var(--radius-md); border: 1px solid var(--border); }
+.article-body figure img { border-radius: var(--radius-md); border: 1px solid var(--border); max-width: 100%; height: auto; }
 .article-body figcaption { color: var(--muted); font-size: var(--text-sm); margin-top: 0.6rem; text-align: center; }
-.article-body table { border-collapse: collapse; width: 100%; margin: 1.8rem 0; font-size: 0.95rem; }
+.article-body table { border-collapse: collapse; width: 100%; max-width: 100%; margin: 1.8rem 0; font-size: 0.95rem; display: block; overflow-x: auto; }
 .article-body th, .article-body td { border: 1px solid var(--border); padding: 0.6rem 0.8rem; text-align: left; }
 .article-body th { background: var(--sand); }
 .article-body .references { font-size: var(--text-sm); color: var(--muted); border-top: 1px solid var(--border); padding-top: 1.2rem; margin-top: 2.5rem; }
@@ -226,7 +227,7 @@
 .related-articles__title { font-family: var(--font-serif); font-size: 1.5rem; }
 .post-nav {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 1rem;
   margin-top: 2rem;
 }
@@ -242,7 +243,7 @@
 .post-nav__next { text-align: right; }
 
 @media (max-width: 980px) {
-  .article-layout--with-toc { grid-template-columns: 1fr; gap: 1rem; }
+  .article-layout--with-toc { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .article-toc { position: static; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1rem 1.2rem; }
   .article-toc__toggle {
     display: block;
@@ -261,7 +262,7 @@
   .article-cover--hero img { aspect-ratio: 16 / 9; }
 }
 @media (max-width: 640px) {
-  .post-nav { grid-template-columns: 1fr; }
+  .post-nav { grid-template-columns: minmax(0, 1fr); }
   .post-nav__next { text-align: left; }
   .article-body { font-size: 1.02rem; }
 }
@@ -276,4 +277,6 @@
 
 // Polish: long-word/code overflow safety on small screens
 .article-body { overflow-wrap: break-word; }
+.article-body a, .article-body code { overflow-wrap: anywhere; }
 .article-body pre { max-width: 100%; }
+.article-body div.highlight, .article-body figure.highlight { max-width: 100%; }
