@@ -15,6 +15,7 @@ logo: /assets/favicon.svg
 
 url: "https://abinrimal.github.io"
 baseurl: ""
+timezone: Australia/Sydney
 
 markdown: kramdown
 highlighter: rouge
