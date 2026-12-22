@@ -110,6 +110,3 @@ CourseStream is published and publicly available on WordPress.org, currently at 
   <figcaption>Figure 8: WordPress.org directory listing</figcaption>
 </figure>
 
-## My contribution
-
-I built CourseStream end to end — from the initial concept and architecture through implementation, WordPress.org review, and publication in the Plugin Directory. That includes the API integration and data mapping, the shortcode interface and PHP helpers, the Control Center and customisations manager, the developer hooks and filters, and the release process through to the published plugin.
