@@ -73,10 +73,25 @@
   font-weight: 600;
   line-height: 1.1;
   margin: 0.8rem 0 1rem;
-  max-width: 22ch;
 }
-.article-header__standfirst { color: var(--ink-soft); font-size: var(--text-xl); line-height: 1.55; max-width: 62ch; }
-.article-header__meta { color: var(--muted); font-size: var(--text-sm); margin-top: 1.2rem; }
+.article-header__standfirst { color: var(--ink-soft); font-size: var(--text-xl); line-height: 1.55; }
+.article-header__meta {
+  color: var(--muted);
+  font-size: var(--text-sm);
+  margin-top: 1.2rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.5rem;
+}
+.article-header__avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  flex: none;
+}
 .article-cover--hero { margin: 2rem 0 0; }
 .article-cover--hero img { aspect-ratio: 16 / 7; }
 .article-cover figcaption { color: var(--muted); font-size: var(--text-xs); margin-top: 0.6rem; }

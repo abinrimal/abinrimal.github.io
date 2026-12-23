@@ -141,15 +141,6 @@ section + section { border-top: 1px solid var(--border); }
 
 .nav-toggle { display: none; }
 
-.site-nav .site-nav__cv {
-  border: 1px solid var(--border-on-navy);
-  border-radius: 999px;
-  padding: 0.35rem 0.9rem;
-}
-
-.site-nav .site-nav__cv:hover {
-  border-color: var(--teal-400);
-}
 
 // ── Hero (soft navy) ──────────────────────────
 // Lighter, airier navy than the original navy-900 so
@@ -538,12 +529,6 @@ hr {
     border-bottom-color: var(--teal-400);
   }
 
-  .site-nav .site-nav__cv {
-    align-self: flex-start;
-    margin-top: 0.85rem;
-    padding: 0.55rem 1.1rem;
-    border: 1px solid var(--border-on-navy);
-  }
 
   .hero-identity {
     flex-direction: column;
@@ -572,4 +557,37 @@ hr {
   .hero { padding: var(--space-4) 0; }
   .cta-section { padding: var(--space-4) 0; }
   hr { margin-block: var(--space-3); }
+}
+
+// ── About page intro ──────────────────────────
+// Portrait beside the intro text. The intro breaks
+// out of the prose measure to the full container
+// width (prose is left-aligned in the container,
+// so no offset is needed); stacked on mobile.
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 2.5rem;
+  align-items: start;
+  width: min(var(--container), 92vw);
+  margin-bottom: var(--space-3);
+}
+.about-intro__text > :first-child { margin-top: 0; }
+.about-intro__photo { margin: 0; }
+.about-intro__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 860px) {
+  .about-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .about-intro__photo { max-width: 420px; }
 }
