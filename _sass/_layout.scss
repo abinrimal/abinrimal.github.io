@@ -559,17 +559,20 @@ hr {
   hr { margin-block: var(--space-3); }
 }
 
-// ── About page intro ──────────────────────────
-// Portrait beside the intro text. The intro breaks
-// out of the prose measure to the full container
-// width (prose is left-aligned in the container,
-// so no offset is needed); stacked on mobile.
+// ── About page ────────────────────────────────
+// Full container width, like the blog article
+// header: no narrow prose measure squeezing the
+// text into the middle. Headings, paragraphs,
+// lists and timeline all align to the container
+// edges; intro portrait sits right on desktop,
+// stacked on mobile.
+.prose--wide { max-width: none; }
+
 .about-intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 340px;
   gap: 2.5rem;
   align-items: start;
-  width: min(var(--container), 92vw);
   margin-bottom: var(--space-3);
 }
 .about-intro__text > :first-child { margin-top: 0; }

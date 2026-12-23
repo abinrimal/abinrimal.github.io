@@ -3,6 +3,7 @@ layout: page
 title: About
 description: "About Abin Rimal, a software engineer in Sydney, Australia, specialising in backend and cloud engineering, with 7+ years of experience building and operating production systems."
 permalink: /about/
+wide: true
 ---
 
 <div class="about-intro">
