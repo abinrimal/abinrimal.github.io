@@ -5,6 +5,9 @@ description: "About Abin Rimal, a software engineer in Sydney, Australia, specia
 permalink: /about/
 ---
 
+<div class="about-intro">
+  <div class="about-intro__text" markdown="1">
+
 ## About me
 
 I'm Abin Rimal, a software engineer based in Sydney, Australia. I specialise in backend and cloud engineering, with supporting experience in full-stack development, DevOps automation and application security.
@@ -12,6 +15,15 @@ I'm Abin Rimal, a software engineer based in Sydney, Australia. I specialise in 
 Most of my work is production software: backend APIs, database-backed web applications, cloud infrastructure, and the deployment and security work around them. I've done that work for more than seven years, first in Nepal and now in Australia.
 
 I completed a Master of Information Technology with a Cybersecurity specialisation at CIHE Australia in 2026.
+
+  </div>
+  <figure class="about-intro__photo">
+    <picture>
+      <source srcset="{{ '/assets/images/abin-about.webp' | relative_url }}" type="image/webp">
+      <img src="{{ '/assets/images/abin-about.jpg' | relative_url }}" alt="Abin Rimal" width="960" height="1200" loading="lazy" decoding="async">
+    </picture>
+  </figure>
+</div>
 
 ---
 
