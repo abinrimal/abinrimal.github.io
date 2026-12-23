@@ -566,11 +566,16 @@ hr {
 // lists and timeline all align to the container
 // edges; intro portrait sits right on desktop,
 // stacked on mobile.
-.prose--wide { max-width: none; }
+// Higher specificity than `.prose` in _post.scss,
+// which is imported AFTER this file — a plain
+// `.prose--wide` rule loses to `.prose`'s
+// max-width: var(--measure) (72ch) and the page
+// stays squeezed in the middle.
+.prose.prose--wide { max-width: none; }
 
 .about-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 340px;
+  grid-template-columns: minmax(0, 1fr) 400px;
   gap: 2.5rem;
   align-items: start;
   margin-bottom: var(--space-3);
